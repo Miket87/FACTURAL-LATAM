@@ -1,0 +1,12 @@
+node_modules/
+dist/
+*.tsbuildinfo
+__pycache__/
+*.egg-info/
+.pytest_cache/
+build/
+.venv/
+# Nunca subas certificados ni folios reales
+*.p12
+*.pfx
+!fixtures/claves-prueba/*

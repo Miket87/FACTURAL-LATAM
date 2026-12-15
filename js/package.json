@@ -1,0 +1,65 @@
+{
+  "name": "factura-latam",
+  "version": "0.1.0",
+  "description": "Facturación electrónica abierta para Latinoamérica: arma, valida y firma facturas de Bolivia (SIN/SIAT) y Chile (SII/DTE). TypeScript y Python.",
+  "keywords": [
+    "factura electronica",
+    "facturacion electronica",
+    "siat",
+    "sin",
+    "bolivia",
+    "cuf",
+    "sii",
+    "dte",
+    "chile",
+    "timbre",
+    "xmldsig",
+    "e-invoicing",
+    "latam"
+  ],
+  "license": "MIT",
+  "author": "Miguel Toledo",
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/esm/index.d.ts",
+      "import": "./dist/esm/index.js",
+      "require": "./dist/cjs/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "sideEffects": false,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && tsc -p tsconfig.cjs.json && node scripts/marcar-dist.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "aletras": "^0.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "5.9"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Miket87/factura-latam.git",
+    "directory": "js"
+  },
+  "homepage": "https://github.com/Miket87/factura-latam#readme",
+  "bugs": {
+    "url": "https://github.com/Miket87/factura-latam/issues"
+  }
+}

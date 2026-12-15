@@ -1,0 +1,73 @@
+{
+  "_nota": "Entradas de prueba compartidas por TypeScript y Python. scripts/llenar-casos.mjs calcula las salidas esperadas en casos.json. Los datos son inventados.",
+  "cufOficial": [
+    {
+      "_fuente": "Ejemplo de factura del SIN repetido en proyectos públicos (modalidad electrónica)",
+      "datos": { "nit": "1003579028", "fechaEmision": "2021-10-07T09:01:24.178", "codigoSucursal": 0, "modalidad": 1, "tipoEmision": 1, "tipoFactura": 1, "codigoDocumentoSector": 1, "numeroFactura": 1, "codigoPuntoVenta": 0, "codigoControl": "67A75AC82F24C74" },
+      "cuf": "44AAEC00DBD34C819B4D7AFD5F91900D3A059E06A467A75AC82F24C74"
+    },
+    {
+      "_fuente": "Ejemplo de factura del SIN repetido en proyectos públicos (modalidad computarizada)",
+      "datos": { "nit": "1003579028", "fechaEmision": "2021-10-06T16:03:48.675", "codigoSucursal": 0, "modalidad": 2, "tipoEmision": 1, "tipoFactura": 1, "codigoDocumentoSector": 1, "numeroFactura": 1, "codigoPuntoVenta": 0, "codigoControl": "67A75AC82F24C74" },
+      "cuf": "44AAEC00DBD34C53C3E2CCE1A3FA7AF1E2A08606A667A75AC82F24C74"
+    }
+  ],
+  "rut": [
+    ["12.345.678-5", true], ["12345678-5", true], ["123456785", true], ["12345678-K", false],
+    ["76000001-9", true], ["76000002-7", true], ["11111111-1", true], ["1-9", true], ["10000013-k", true],
+    ["7600000-1", false], ["", false], ["abc", false], ["123456789-0", false]
+  ],
+  "boliviaBase": {
+    "emisor": { "nit": "1023456789", "razonSocial": "COMERCIAL ANDINA S.R.L.", "municipio": "La Paz", "direccion": "Av. 16 de Julio N° 1490, El Prado", "telefono": "2201234", "codigoSucursal": 0, "codigoPuntoVenta": 0 },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": { "nombreRazonSocial": "Pérez & Asociados", "tipoDocumento": 5, "numeroDocumento": "4567890013", "codigo": "CLI-0001" },
+    "items": [
+      { "actividadEconomica": "477300", "codigoProductoSin": "99100", "codigoProducto": "CAF-500", "descripcion": "Café molido 500 g", "cantidad": "3", "unidadMedida": 58, "precioUnitario": "45.50" },
+      { "actividadEconomica": "477300", "codigoProductoSin": "99100", "codigoProducto": "AZU-1KG", "descripcion": "Azúcar <refinada> 1 kg", "cantidad": "2.5", "unidadMedida": 58, "precioUnitario": "8.333", "montoDescuento": "1.25" }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1"
+  },
+  "bolivia": [
+    { "nombre": "electrónica base", "cambios": {} },
+    { "nombre": "computarizada con CI y complemento", "cambios": { "modalidad": 2, "cliente": { "nombreRazonSocial": "Juana Mamani", "tipoDocumento": 1, "numeroDocumento": "4789123", "complemento": "1A", "codigo": "CLI-0002" } } },
+    { "nombre": "tarjeta, gift card y descuento adicional", "cambios": { "codigoMetodoPago": 2, "numeroTarjeta": "4797000000007896", "descuentoAdicional": "10.00", "montoGiftCard": "50", "emisor": { "nit": "1023456789", "razonSocial": "COMERCIAL ANDINA S.R.L.", "municipio": "Santa Cruz", "direccion": "Calle Sucre 45", "codigoSucursal": 3, "codigoPuntoVenta": 12 } } },
+    { "nombre": "dólares con tipo de cambio", "cambios": { "codigoMoneda": 2, "tipoCambio": "6.96", "numeroFactura": 9999999999 } },
+    { "nombre": "fuera de línea", "cambios": { "tipoEmision": 2, "cafc": "1011917833B0D", "codigoExcepcion": 1 } },
+    { "nombre": "error: NIT con letras y sin ítems", "cambios": { "emisor": { "nit": "12AB", "razonSocial": "X", "municipio": "La Paz", "direccion": "Y" }, "items": [] } },
+    { "nombre": "error: tarjeta sin número y complemento con NIT", "cambios": { "codigoMetodoPago": 2, "cliente": { "tipoDocumento": 5, "numeroDocumento": "4567890013", "complemento": "1A", "codigo": "C" } } },
+    { "nombre": "error: fecha y descuento mayor que el ítem", "cambios": { "fechaEmision": "2026-02-30T10:00:00.000", "items": [ { "actividadEconomica": "477300", "codigoProductoSin": "99100", "codigoProducto": "P", "descripcion": "D", "cantidad": "1", "unidadMedida": 58, "precioUnitario": "10", "montoDescuento": "10.01" } ] } },
+    { "nombre": "error: boliviano con tipo de cambio distinto de 1 y decimales de más", "cambios": { "tipoCambio": "6.96", "items": [ { "actividadEconomica": "477300", "codigoProductoSin": "99100", "codigoProducto": "P", "descripcion": "D", "cantidad": "1.123456", "unidadMedida": 58, "precioUnitario": "10" } ] } },
+    { "nombre": "error: gift card mayor que el total", "cambios": { "montoGiftCard": "999.99" } }
+  ],
+  "chileBase": {
+    "tipo": 33,
+    "folio": 60,
+    "fechaEmision": "2026-12-14",
+    "emisor": { "rut": "76.000.001-9", "razonSocial": "EMPRESA DE PRUEBA SPA", "giro": "Venta al por menor de artículos de ferretería", "acteco": [475201], "direccion": "Av. Providencia 1234, of. 56", "comuna": "Providencia", "ciudad": "Santiago", "correo": "facturas@ejemplo.cl" },
+    "receptor": { "rut": "76000002-7", "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE", "giro": "Construcción", "direccion": "Calle Ñuble 77", "comuna": "Ñuñoa", "ciudad": "Santiago" },
+    "items": [
+      { "nombre": "Martillo carpintero 16 oz", "cantidad": "12", "unidad": "UN", "precioUnitario": "5990", "codigo": { "tipo": "INT1", "valor": "MAR-16" } },
+      { "nombre": "Clavos 2\" caja 1 kg", "cantidad": "3.5", "unidad": "KG", "precioUnitario": "2490.5", "descuento": "500" },
+      { "nombre": "Despacho a obra", "monto": "15000", "exento": true }
+    ],
+    "formaPago": 2,
+    "fechaVencimiento": "2027-01-13",
+    "referencias": [ { "tipoDocumento": "801", "folio": "OC-4471", "fecha": "2026-12-10", "razon": "Orden de compra" } ]
+  },
+  "chile": [
+    { "nombre": "factura afecta 33", "caf": "caf-prueba-33.xml", "cambios": {} },
+    { "nombre": "factura exenta 34", "caf": "caf-prueba-34.xml", "cambios": { "tipo": 34, "folio": 7, "formaPago": 1, "fechaVencimiento": null, "items": [ { "nombre": "Asesoría contable diciembre", "precioUnitario": "350000" } ], "referencias": [] } },
+    { "nombre": "nota de crédito 61 que anula", "caf": "caf-prueba-61.xml", "cambios": { "tipo": 61, "folio": 1, "fechaVencimiento": null, "formaPago": null, "referencias": [ { "tipoDocumento": "33", "folio": "60", "fecha": "2026-12-14", "codigo": 1, "razon": "Anula factura" } ] } },
+    { "nombre": "nota de débito 56 por intereses", "caf": "caf-prueba-56.xml", "cambios": { "tipo": 56, "folio": 2, "fechaVencimiento": null, "items": [ { "nombre": "Intereses por mora", "monto": "8403" } ], "referencias": [ { "tipoDocumento": "33", "folio": "60", "fecha": "2026-12-14", "codigo": 3, "razon": "Intereses" } ] } },
+    { "nombre": "error: RUT y emoji", "caf": "caf-prueba-33.xml", "cambios": { "receptor": { "rut": "76000002-8", "razonSocial": "Cliente 😀", "giro": "G", "direccion": "D", "comuna": "C" } } },
+    { "nombre": "error: nota sin referencia", "caf": "caf-prueba-61.xml", "cambios": { "tipo": 61, "referencias": [] } },
+    { "nombre": "error: 33 solo exenta", "caf": "caf-prueba-33.xml", "cambios": { "items": [ { "nombre": "Flete", "monto": "1000", "exento": true } ] } },
+    { "nombre": "error de CAF: folio fuera de rango", "caf": "caf-prueba-33.xml", "cambios": { "folio": 5000 }, "errorCaf": true },
+    { "nombre": "error de CAF: tipo distinto", "caf": "caf-prueba-34.xml", "cambios": {}, "errorCaf": true }
+  ],
+  "marcaDeTiempo": "2026-12-14T11:30:00"
+}

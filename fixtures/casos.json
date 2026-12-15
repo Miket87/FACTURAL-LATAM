@@ -1,0 +1,1203 @@
+{
+ "marcaDeTiempo": "2026-12-14T11:30:00",
+ "cufOficial": [
+  {
+   "_fuente": "Ejemplo de factura del SIN repetido en proyectos públicos (modalidad electrónica)",
+   "datos": {
+    "nit": "1003579028",
+    "fechaEmision": "2021-10-07T09:01:24.178",
+    "codigoSucursal": 0,
+    "modalidad": 1,
+    "tipoEmision": 1,
+    "tipoFactura": 1,
+    "codigoDocumentoSector": 1,
+    "numeroFactura": 1,
+    "codigoPuntoVenta": 0,
+    "codigoControl": "67A75AC82F24C74"
+   },
+   "cuf": "44AAEC00DBD34C819B4D7AFD5F91900D3A059E06A467A75AC82F24C74"
+  },
+  {
+   "_fuente": "Ejemplo de factura del SIN repetido en proyectos públicos (modalidad computarizada)",
+   "datos": {
+    "nit": "1003579028",
+    "fechaEmision": "2021-10-06T16:03:48.675",
+    "codigoSucursal": 0,
+    "modalidad": 2,
+    "tipoEmision": 1,
+    "tipoFactura": 1,
+    "codigoDocumentoSector": 1,
+    "numeroFactura": 1,
+    "codigoPuntoVenta": 0,
+    "codigoControl": "67A75AC82F24C74"
+   },
+   "cuf": "44AAEC00DBD34C53C3E2CCE1A3FA7AF1E2A08606A667A75AC82F24C74"
+  }
+ ],
+ "rut": [
+  [
+   "12.345.678-5",
+   true
+  ],
+  [
+   "12345678-5",
+   true
+  ],
+  [
+   "123456785",
+   true
+  ],
+  [
+   "12345678-K",
+   false
+  ],
+  [
+   "76000001-9",
+   true
+  ],
+  [
+   "76000002-7",
+   true
+  ],
+  [
+   "11111111-1",
+   true
+  ],
+  [
+   "1-9",
+   true
+  ],
+  [
+   "10000013-k",
+   true
+  ],
+  [
+   "7600000-1",
+   false
+  ],
+  [
+   "",
+   false
+  ],
+  [
+   "abc",
+   false
+  ],
+  [
+   "123456789-0",
+   false
+  ]
+ ],
+ "bolivia": [
+  {
+   "nombre": "electrónica base",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "La Paz",
+     "direccion": "Av. 16 de Julio N° 1490, El Prado",
+     "telefono": "2201234",
+     "codigoSucursal": 0,
+     "codigoPuntoVenta": 0
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Pérez & Asociados",
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "codigo": "CLI-0001"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "CAF-500",
+      "descripcion": "Café molido 500 g",
+      "cantidad": "3",
+      "unidadMedida": 58,
+      "precioUnitario": "45.50"
+     },
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "AZU-1KG",
+      "descripcion": "Azúcar <refinada> 1 kg",
+      "cantidad": "2.5",
+      "unidadMedida": 58,
+      "precioUnitario": "8.333",
+      "montoDescuento": "1.25"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1"
+   },
+   "totales": {
+    "subtotales": [
+     "136.50",
+     "19.58"
+    ],
+    "montoTotal": "156.08",
+    "montoTotalSujetoIva": "156.08",
+    "montoTotalMoneda": "156.08",
+    "creditoFiscal": "20.29"
+   },
+   "cuf": "46071AF76898C9AEAC9B633ED42659C1EDFE5B3C21A1B2C3D4E5F6071",
+   "letras": "Ciento cincuenta y seis 08/100 Bolivianos",
+   "qr": "https://siat.impuestos.gob.bo/consulta/QR?nit=1023456789&cuf=46071AF76898C9AEAC9B633ED42659C1EDFE5B3C21A1B2C3D4E5F6071&numero=125&t=1",
+   "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaElectronicaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaElectronicaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>La Paz</municipio><telefono>2201234</telefono><numeroFactura>125</numeroFactura><cuf>46071AF76898C9AEAC9B633ED42659C1EDFE5B3C21A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>0</codigoSucursal><direccion>Av. 16 de Julio N° 1490, El Prado</direccion><codigoPuntoVenta>0</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Pérez &amp; Asociados</nombreRazonSocial><codigoTipoDocumentoIdentidad>5</codigoTipoDocumentoIdentidad><numeroDocumento>4567890013</numeroDocumento><complemento xsi:nil=\"true\"></complemento><codigoCliente>CLI-0001</codigoCliente><codigoMetodoPago>1</codigoMetodoPago><numeroTarjeta xsi:nil=\"true\"></numeroTarjeta><montoTotal>156.08</montoTotal><montoTotalSujetoIva>156.08</montoTotalSujetoIva><codigoMoneda>1</codigoMoneda><tipoCambio>1.00</tipoCambio><montoTotalMoneda>156.08</montoTotalMoneda><montoGiftCard xsi:nil=\"true\"></montoGiftCard><descuentoAdicional xsi:nil=\"true\"></descuentoAdicional><codigoExcepcion xsi:nil=\"true\"></codigoExcepcion><cafc xsi:nil=\"true\"></cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle></facturaElectronicaCompraVenta>",
+   "xmlFirmado": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaElectronicaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaElectronicaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>La Paz</municipio><telefono>2201234</telefono><numeroFactura>125</numeroFactura><cuf>46071AF76898C9AEAC9B633ED42659C1EDFE5B3C21A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>0</codigoSucursal><direccion>Av. 16 de Julio N° 1490, El Prado</direccion><codigoPuntoVenta>0</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Pérez &amp; Asociados</nombreRazonSocial><codigoTipoDocumentoIdentidad>5</codigoTipoDocumentoIdentidad><numeroDocumento>4567890013</numeroDocumento><complemento xsi:nil=\"true\"></complemento><codigoCliente>CLI-0001</codigoCliente><codigoMetodoPago>1</codigoMetodoPago><numeroTarjeta xsi:nil=\"true\"></numeroTarjeta><montoTotal>156.08</montoTotal><montoTotalSujetoIva>156.08</montoTotalSujetoIva><codigoMoneda>1</codigoMoneda><tipoCambio>1.00</tipoCambio><montoTotalMoneda>156.08</montoTotalMoneda><montoGiftCard xsi:nil=\"true\"></montoGiftCard><descuentoAdicional xsi:nil=\"true\"></descuentoAdicional><codigoExcepcion xsi:nil=\"true\"></codigoExcepcion><cafc xsi:nil=\"true\"></cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></CanonicalizationMethod><SignatureMethod Algorithm=\"http://www.w3.org/2001/04/xmldsig-more#rsa-sha256\"></SignatureMethod><Reference URI=\"\"><Transforms><Transform Algorithm=\"http://www.w3.org/2000/09/xmldsig#enveloped-signature\"></Transform><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments\"></Transform></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#sha256\"></DigestMethod><DigestValue>MsOhAgCa7JPh0mM4JwNsjZ7ma63f6E7kAP0Tmq5YoqA=</DigestValue></Reference></SignedInfo><SignatureValue>MXwWnwRFsvN+J1HNOH+kXu+zL2Bdhc0wkjMs08Rtn0HgB2M+459+7d9VVK56FWqTUp/MCGuczMmLnfudrzHaX4dr8QIoinkraRp0RHQhtV/sL7PgPNqhhJraHs1rx0Bm/OpRHiTMAGL6yLkEav7PDQMZBa1KgMTe68yxxpP/fd26IddybD4E1B5WBxskmgtyrCuTmKHmzYZlEbC4iiVzC6c20NsTFMDlMg3HgECg5B/otHi7H9nefEiTu3kb725nHQ/XXPQEoms6DG5/udTlyOImGo0Y/yCy+bkYl4W+veATCSNstnKLT/dq2v7ou0jSLk+IgqHDpf8hzXc5QkH3tg==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIDkTCCAnmgAwIBAgIUaQUgrGChbJE2zUCq0ZIRCoFFqWYwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzAgFw0yNjEyMTUwMDM1MzZaGA8yMTI2MTEyMTAwMzUzNlowVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsmy1fVvMYLChHbwkq+/y0BJ5Y6ssvd1YtkcFbkFNYcNoRNVreeRErSKqFEwP0+UoF0a3NtMBpyQ34CDpuYFIXwc1LOrCsOkadjzL9r1Uqprn4PRFPeKMr/Q/Jbq44DGR2F/iAsP4yCu+lTWXUxfFRETRWrx0h5B5fY9I/3dpxrCR67CdC5TKUZUxw4dWOahXcB9Ohiavy66pCTOpTDe7xywpQkYtQ5pJtc02kF8zfKWmLYMO7De0kaYG+LGgzXYgVsU/qXatADR/3E821Ve/PUtW4UHHeGM0TYCjC2u4nZeqTz3sYOWyNPmhC4kctfL9/xtnx+C9eftX25wnQR7ZkCAwEAAaNTMFEwHQYDVR0OBBYEFMf6i3nzspF5I1WeSzbUpbD1MouWMB8GA1UdIwQYMBaAFMf6i3nzspF5I1WeSzbUpbD1MouWMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAKadHMMH7bp3hyGcVNuZlW1vPCowykjfrcdHwBE6Urk0w2AxbpPh5kkI1GF/55aAtxnMZElGQhyLFFsAxJ8RGpGP2GPtNkBGvepeH4gGHpSD+/LCyWC7qkONyp+ApQ0W/TwyO2mJqR/OMNSr/Re+0IsV8uNYuhESsxkqP3ecAcQwGeobYIEufe+hL1VXJLPfLN1jwZeZQhN//CRgiFBZbN+ktcZ7hohLfVtsaG7K7p+cg/eifBu5ivKcmbDPN68WnEClcKzaDIO4MwOTPXU1D4021FJ3q2DjffnrhsHCLfmNWY2dQlwnFgwKigrNFTy2StALjCqghkQUoICR8HQ9Hqc=</X509Certificate></X509Data></KeyInfo></Signature></facturaElectronicaCompraVenta>"
+  },
+  {
+   "nombre": "computarizada con CI y complemento",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "La Paz",
+     "direccion": "Av. 16 de Julio N° 1490, El Prado",
+     "telefono": "2201234",
+     "codigoSucursal": 0,
+     "codigoPuntoVenta": 0
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Juana Mamani",
+     "tipoDocumento": 1,
+     "numeroDocumento": "4789123",
+     "complemento": "1A",
+     "codigo": "CLI-0002"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "CAF-500",
+      "descripcion": "Café molido 500 g",
+      "cantidad": "3",
+      "unidadMedida": 58,
+      "precioUnitario": "45.50"
+     },
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "AZU-1KG",
+      "descripcion": "Azúcar <refinada> 1 kg",
+      "cantidad": "2.5",
+      "unidadMedida": 58,
+      "precioUnitario": "8.333",
+      "montoDescuento": "1.25"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1",
+    "modalidad": 2
+   },
+   "totales": {
+    "subtotales": [
+     "136.50",
+     "19.58"
+    ],
+    "montoTotal": "156.08",
+    "montoTotalSujetoIva": "156.08",
+    "montoTotalMoneda": "156.08",
+    "creditoFiscal": "20.29"
+   },
+   "cuf": "46071AF76898C9AEAC9B633ED4B120E4F288433C25A1B2C3D4E5F6071",
+   "letras": "Ciento cincuenta y seis 08/100 Bolivianos",
+   "qr": "https://siat.impuestos.gob.bo/consulta/QR?nit=1023456789&cuf=46071AF76898C9AEAC9B633ED4B120E4F288433C25A1B2C3D4E5F6071&numero=125&t=1",
+   "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaComputarizadaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaComputarizadaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>La Paz</municipio><telefono>2201234</telefono><numeroFactura>125</numeroFactura><cuf>46071AF76898C9AEAC9B633ED4B120E4F288433C25A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>0</codigoSucursal><direccion>Av. 16 de Julio N° 1490, El Prado</direccion><codigoPuntoVenta>0</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Juana Mamani</nombreRazonSocial><codigoTipoDocumentoIdentidad>1</codigoTipoDocumentoIdentidad><numeroDocumento>4789123</numeroDocumento><complemento>1A</complemento><codigoCliente>CLI-0002</codigoCliente><codigoMetodoPago>1</codigoMetodoPago><numeroTarjeta xsi:nil=\"true\"></numeroTarjeta><montoTotal>156.08</montoTotal><montoTotalSujetoIva>156.08</montoTotalSujetoIva><codigoMoneda>1</codigoMoneda><tipoCambio>1.00</tipoCambio><montoTotalMoneda>156.08</montoTotalMoneda><montoGiftCard xsi:nil=\"true\"></montoGiftCard><descuentoAdicional xsi:nil=\"true\"></descuentoAdicional><codigoExcepcion xsi:nil=\"true\"></codigoExcepcion><cafc xsi:nil=\"true\"></cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle></facturaComputarizadaCompraVenta>",
+   "xmlFirmado": null
+  },
+  {
+   "nombre": "tarjeta, gift card y descuento adicional",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "Santa Cruz",
+     "direccion": "Calle Sucre 45",
+     "codigoSucursal": 3,
+     "codigoPuntoVenta": 12
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Pérez & Asociados",
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "codigo": "CLI-0001"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "CAF-500",
+      "descripcion": "Café molido 500 g",
+      "cantidad": "3",
+      "unidadMedida": 58,
+      "precioUnitario": "45.50"
+     },
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "AZU-1KG",
+      "descripcion": "Azúcar <refinada> 1 kg",
+      "cantidad": "2.5",
+      "unidadMedida": 58,
+      "precioUnitario": "8.333",
+      "montoDescuento": "1.25"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1",
+    "codigoMetodoPago": 2,
+    "numeroTarjeta": "4797000000007896",
+    "descuentoAdicional": "10.00",
+    "montoGiftCard": "50"
+   },
+   "totales": {
+    "subtotales": [
+     "136.50",
+     "19.58"
+    ],
+    "montoTotal": "146.08",
+    "montoTotalSujetoIva": "96.08",
+    "montoTotalMoneda": "146.08",
+    "creditoFiscal": "12.49"
+   },
+   "cuf": "46071AF76898C9AEAC9B633EE469AFDC76278B3C99A1B2C3D4E5F6071",
+   "letras": "Ciento cuarenta y seis 08/100 Bolivianos",
+   "qr": "https://siat.impuestos.gob.bo/consulta/QR?nit=1023456789&cuf=46071AF76898C9AEAC9B633EE469AFDC76278B3C99A1B2C3D4E5F6071&numero=125&t=1",
+   "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaElectronicaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaElectronicaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>Santa Cruz</municipio><telefono xsi:nil=\"true\"></telefono><numeroFactura>125</numeroFactura><cuf>46071AF76898C9AEAC9B633EE469AFDC76278B3C99A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>3</codigoSucursal><direccion>Calle Sucre 45</direccion><codigoPuntoVenta>12</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Pérez &amp; Asociados</nombreRazonSocial><codigoTipoDocumentoIdentidad>5</codigoTipoDocumentoIdentidad><numeroDocumento>4567890013</numeroDocumento><complemento xsi:nil=\"true\"></complemento><codigoCliente>CLI-0001</codigoCliente><codigoMetodoPago>2</codigoMetodoPago><numeroTarjeta>4797000000007896</numeroTarjeta><montoTotal>146.08</montoTotal><montoTotalSujetoIva>96.08</montoTotalSujetoIva><codigoMoneda>1</codigoMoneda><tipoCambio>1.00</tipoCambio><montoTotalMoneda>146.08</montoTotalMoneda><montoGiftCard>50.00</montoGiftCard><descuentoAdicional>10.00</descuentoAdicional><codigoExcepcion xsi:nil=\"true\"></codigoExcepcion><cafc xsi:nil=\"true\"></cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle></facturaElectronicaCompraVenta>",
+   "xmlFirmado": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaElectronicaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaElectronicaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>Santa Cruz</municipio><telefono xsi:nil=\"true\"></telefono><numeroFactura>125</numeroFactura><cuf>46071AF76898C9AEAC9B633EE469AFDC76278B3C99A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>3</codigoSucursal><direccion>Calle Sucre 45</direccion><codigoPuntoVenta>12</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Pérez &amp; Asociados</nombreRazonSocial><codigoTipoDocumentoIdentidad>5</codigoTipoDocumentoIdentidad><numeroDocumento>4567890013</numeroDocumento><complemento xsi:nil=\"true\"></complemento><codigoCliente>CLI-0001</codigoCliente><codigoMetodoPago>2</codigoMetodoPago><numeroTarjeta>4797000000007896</numeroTarjeta><montoTotal>146.08</montoTotal><montoTotalSujetoIva>96.08</montoTotalSujetoIva><codigoMoneda>1</codigoMoneda><tipoCambio>1.00</tipoCambio><montoTotalMoneda>146.08</montoTotalMoneda><montoGiftCard>50.00</montoGiftCard><descuentoAdicional>10.00</descuentoAdicional><codigoExcepcion xsi:nil=\"true\"></codigoExcepcion><cafc xsi:nil=\"true\"></cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></CanonicalizationMethod><SignatureMethod Algorithm=\"http://www.w3.org/2001/04/xmldsig-more#rsa-sha256\"></SignatureMethod><Reference URI=\"\"><Transforms><Transform Algorithm=\"http://www.w3.org/2000/09/xmldsig#enveloped-signature\"></Transform><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments\"></Transform></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#sha256\"></DigestMethod><DigestValue>4fpXxmXXiED6WsTf3npHrv8xwFr9stFe2oIoLEtbC0Y=</DigestValue></Reference></SignedInfo><SignatureValue>Zqs1NtDZ8Sf/XW2OhRe+cX8RLqOWdHlZrbKfSVt4jriCDUhw5U4u15ppu5BPFHntxmg85rMAZ6T2aDTzWM0pFSbt0HlBk5xcoLXU6RKBjSrAFkMRDnV8MCfrXlaR+zmquq4v/pGxVwqTszF9zWIb5QdTMA0aCFMHdK8AI/8y0dSJh+HaA1LGHUvrbq9avxlFa7Mg8/9AHPHPD+B7i4ykAMdoAtqSVU/y2NtR5mAxKlB0WzqpVm9T7EF1hX8UNDINNA0QcqY+aqeGgIbXz8aN8EMiY9pU8SOBhLyktP0goGj+jHLjrPvEuGtnAeErmPBFKltlIbZvOtSeF/pqdlaqIg==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIDkTCCAnmgAwIBAgIUaQUgrGChbJE2zUCq0ZIRCoFFqWYwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzAgFw0yNjEyMTUwMDM1MzZaGA8yMTI2MTEyMTAwMzUzNlowVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsmy1fVvMYLChHbwkq+/y0BJ5Y6ssvd1YtkcFbkFNYcNoRNVreeRErSKqFEwP0+UoF0a3NtMBpyQ34CDpuYFIXwc1LOrCsOkadjzL9r1Uqprn4PRFPeKMr/Q/Jbq44DGR2F/iAsP4yCu+lTWXUxfFRETRWrx0h5B5fY9I/3dpxrCR67CdC5TKUZUxw4dWOahXcB9Ohiavy66pCTOpTDe7xywpQkYtQ5pJtc02kF8zfKWmLYMO7De0kaYG+LGgzXYgVsU/qXatADR/3E821Ve/PUtW4UHHeGM0TYCjC2u4nZeqTz3sYOWyNPmhC4kctfL9/xtnx+C9eftX25wnQR7ZkCAwEAAaNTMFEwHQYDVR0OBBYEFMf6i3nzspF5I1WeSzbUpbD1MouWMB8GA1UdIwQYMBaAFMf6i3nzspF5I1WeSzbUpbD1MouWMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAKadHMMH7bp3hyGcVNuZlW1vPCowykjfrcdHwBE6Urk0w2AxbpPh5kkI1GF/55aAtxnMZElGQhyLFFsAxJ8RGpGP2GPtNkBGvepeH4gGHpSD+/LCyWC7qkONyp+ApQ0W/TwyO2mJqR/OMNSr/Re+0IsV8uNYuhESsxkqP3ecAcQwGeobYIEufe+hL1VXJLPfLN1jwZeZQhN//CRgiFBZbN+ktcZ7hohLfVtsaG7K7p+cg/eifBu5ivKcmbDPN68WnEClcKzaDIO4MwOTPXU1D4021FJ3q2DjffnrhsHCLfmNWY2dQlwnFgwKigrNFTy2StALjCqghkQUoICR8HQ9Hqc=</X509Certificate></X509Data></KeyInfo></Signature></facturaElectronicaCompraVenta>"
+  },
+  {
+   "nombre": "dólares con tipo de cambio",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "La Paz",
+     "direccion": "Av. 16 de Julio N° 1490, El Prado",
+     "telefono": "2201234",
+     "codigoSucursal": 0,
+     "codigoPuntoVenta": 0
+    },
+    "numeroFactura": 9999999999,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Pérez & Asociados",
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "codigo": "CLI-0001"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "CAF-500",
+      "descripcion": "Café molido 500 g",
+      "cantidad": "3",
+      "unidadMedida": 58,
+      "precioUnitario": "45.50"
+     },
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "AZU-1KG",
+      "descripcion": "Azúcar <refinada> 1 kg",
+      "cantidad": "2.5",
+      "unidadMedida": 58,
+      "precioUnitario": "8.333",
+      "montoDescuento": "1.25"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1",
+    "codigoMoneda": 2,
+    "tipoCambio": "6.96"
+   },
+   "totales": {
+    "subtotales": [
+     "136.50",
+     "19.58"
+    ],
+    "montoTotal": "156.08",
+    "montoTotalSujetoIva": "156.08",
+    "montoTotalMoneda": "22.43",
+    "creditoFiscal": "20.29"
+   },
+   "cuf": "46071AF76898C9AEAC9B633ED4265D4F6CA2617960A1B2C3D4E5F6071",
+   "letras": "Ciento cincuenta y seis 08/100 Bolivianos",
+   "qr": "https://siat.impuestos.gob.bo/consulta/QR?nit=1023456789&cuf=46071AF76898C9AEAC9B633ED4265D4F6CA2617960A1B2C3D4E5F6071&numero=9999999999&t=1",
+   "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaElectronicaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaElectronicaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>La Paz</municipio><telefono>2201234</telefono><numeroFactura>9999999999</numeroFactura><cuf>46071AF76898C9AEAC9B633ED4265D4F6CA2617960A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>0</codigoSucursal><direccion>Av. 16 de Julio N° 1490, El Prado</direccion><codigoPuntoVenta>0</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Pérez &amp; Asociados</nombreRazonSocial><codigoTipoDocumentoIdentidad>5</codigoTipoDocumentoIdentidad><numeroDocumento>4567890013</numeroDocumento><complemento xsi:nil=\"true\"></complemento><codigoCliente>CLI-0001</codigoCliente><codigoMetodoPago>1</codigoMetodoPago><numeroTarjeta xsi:nil=\"true\"></numeroTarjeta><montoTotal>156.08</montoTotal><montoTotalSujetoIva>156.08</montoTotalSujetoIva><codigoMoneda>2</codigoMoneda><tipoCambio>6.96</tipoCambio><montoTotalMoneda>22.43</montoTotalMoneda><montoGiftCard xsi:nil=\"true\"></montoGiftCard><descuentoAdicional xsi:nil=\"true\"></descuentoAdicional><codigoExcepcion xsi:nil=\"true\"></codigoExcepcion><cafc xsi:nil=\"true\"></cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle></facturaElectronicaCompraVenta>",
+   "xmlFirmado": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaElectronicaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaElectronicaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>La Paz</municipio><telefono>2201234</telefono><numeroFactura>9999999999</numeroFactura><cuf>46071AF76898C9AEAC9B633ED4265D4F6CA2617960A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>0</codigoSucursal><direccion>Av. 16 de Julio N° 1490, El Prado</direccion><codigoPuntoVenta>0</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Pérez &amp; Asociados</nombreRazonSocial><codigoTipoDocumentoIdentidad>5</codigoTipoDocumentoIdentidad><numeroDocumento>4567890013</numeroDocumento><complemento xsi:nil=\"true\"></complemento><codigoCliente>CLI-0001</codigoCliente><codigoMetodoPago>1</codigoMetodoPago><numeroTarjeta xsi:nil=\"true\"></numeroTarjeta><montoTotal>156.08</montoTotal><montoTotalSujetoIva>156.08</montoTotalSujetoIva><codigoMoneda>2</codigoMoneda><tipoCambio>6.96</tipoCambio><montoTotalMoneda>22.43</montoTotalMoneda><montoGiftCard xsi:nil=\"true\"></montoGiftCard><descuentoAdicional xsi:nil=\"true\"></descuentoAdicional><codigoExcepcion xsi:nil=\"true\"></codigoExcepcion><cafc xsi:nil=\"true\"></cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></CanonicalizationMethod><SignatureMethod Algorithm=\"http://www.w3.org/2001/04/xmldsig-more#rsa-sha256\"></SignatureMethod><Reference URI=\"\"><Transforms><Transform Algorithm=\"http://www.w3.org/2000/09/xmldsig#enveloped-signature\"></Transform><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments\"></Transform></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#sha256\"></DigestMethod><DigestValue>LQCDpxL3aNR2s+hxi/7bTuSI4DOBM671CYcrQRFC7Cg=</DigestValue></Reference></SignedInfo><SignatureValue>ghI9QgXPvIUn2KEzVEvjnkeNX3eWvLW81PHZn/zEA9IzmscJUQVX1CsdjUjY0KjgPQ67pVTpcNiljPK6BxWUf7eR7pkb8a8Y0ZaLu6iW32z+snuf45AHwLCNmu0wW8MrctbkgXiAqzHS/1ALqYxwWvPKI0uZq/z4t0WBX195yF1DrYPy+wh0KTcNXzkOIo8MLm2AziZEP6e/y41w6lks6v9m/c4+Frj/amNzJS9zr02+rMm+98G1zLUwDptLo4buq2lMcg28vJali6xcfPCCHqiG0KZxkyE8Ukek+4HhpcGvvjTth5FXFwEdXfxKLWCnvPaKBZ2Sc9M8JMP/UpNgJg==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIDkTCCAnmgAwIBAgIUaQUgrGChbJE2zUCq0ZIRCoFFqWYwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzAgFw0yNjEyMTUwMDM1MzZaGA8yMTI2MTEyMTAwMzUzNlowVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsmy1fVvMYLChHbwkq+/y0BJ5Y6ssvd1YtkcFbkFNYcNoRNVreeRErSKqFEwP0+UoF0a3NtMBpyQ34CDpuYFIXwc1LOrCsOkadjzL9r1Uqprn4PRFPeKMr/Q/Jbq44DGR2F/iAsP4yCu+lTWXUxfFRETRWrx0h5B5fY9I/3dpxrCR67CdC5TKUZUxw4dWOahXcB9Ohiavy66pCTOpTDe7xywpQkYtQ5pJtc02kF8zfKWmLYMO7De0kaYG+LGgzXYgVsU/qXatADR/3E821Ve/PUtW4UHHeGM0TYCjC2u4nZeqTz3sYOWyNPmhC4kctfL9/xtnx+C9eftX25wnQR7ZkCAwEAAaNTMFEwHQYDVR0OBBYEFMf6i3nzspF5I1WeSzbUpbD1MouWMB8GA1UdIwQYMBaAFMf6i3nzspF5I1WeSzbUpbD1MouWMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAKadHMMH7bp3hyGcVNuZlW1vPCowykjfrcdHwBE6Urk0w2AxbpPh5kkI1GF/55aAtxnMZElGQhyLFFsAxJ8RGpGP2GPtNkBGvepeH4gGHpSD+/LCyWC7qkONyp+ApQ0W/TwyO2mJqR/OMNSr/Re+0IsV8uNYuhESsxkqP3ecAcQwGeobYIEufe+hL1VXJLPfLN1jwZeZQhN//CRgiFBZbN+ktcZ7hohLfVtsaG7K7p+cg/eifBu5ivKcmbDPN68WnEClcKzaDIO4MwOTPXU1D4021FJ3q2DjffnrhsHCLfmNWY2dQlwnFgwKigrNFTy2StALjCqghkQUoICR8HQ9Hqc=</X509Certificate></X509Data></KeyInfo></Signature></facturaElectronicaCompraVenta>"
+  },
+  {
+   "nombre": "fuera de línea",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "La Paz",
+     "direccion": "Av. 16 de Julio N° 1490, El Prado",
+     "telefono": "2201234",
+     "codigoSucursal": 0,
+     "codigoPuntoVenta": 0
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Pérez & Asociados",
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "codigo": "CLI-0001"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "CAF-500",
+      "descripcion": "Café molido 500 g",
+      "cantidad": "3",
+      "unidadMedida": 58,
+      "precioUnitario": "45.50"
+     },
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "AZU-1KG",
+      "descripcion": "Azúcar <refinada> 1 kg",
+      "cantidad": "2.5",
+      "unidadMedida": 58,
+      "precioUnitario": "8.333",
+      "montoDescuento": "1.25"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1",
+    "tipoEmision": 2,
+    "cafc": "1011917833B0D",
+    "codigoExcepcion": 1
+   },
+   "totales": {
+    "subtotales": [
+     "136.50",
+     "19.58"
+    ],
+    "montoTotal": "156.08",
+    "montoTotalSujetoIva": "156.08",
+    "montoTotalMoneda": "156.08",
+    "creditoFiscal": "20.29"
+   },
+   "cuf": "46071AF76898C9AEAC9B633ED4343A78A1A5BF3C24A1B2C3D4E5F6071",
+   "letras": "Ciento cincuenta y seis 08/100 Bolivianos",
+   "qr": "https://siat.impuestos.gob.bo/consulta/QR?nit=1023456789&cuf=46071AF76898C9AEAC9B633ED4343A78A1A5BF3C24A1B2C3D4E5F6071&numero=125&t=1",
+   "xml": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaElectronicaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaElectronicaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>La Paz</municipio><telefono>2201234</telefono><numeroFactura>125</numeroFactura><cuf>46071AF76898C9AEAC9B633ED4343A78A1A5BF3C24A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>0</codigoSucursal><direccion>Av. 16 de Julio N° 1490, El Prado</direccion><codigoPuntoVenta>0</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Pérez &amp; Asociados</nombreRazonSocial><codigoTipoDocumentoIdentidad>5</codigoTipoDocumentoIdentidad><numeroDocumento>4567890013</numeroDocumento><complemento xsi:nil=\"true\"></complemento><codigoCliente>CLI-0001</codigoCliente><codigoMetodoPago>1</codigoMetodoPago><numeroTarjeta xsi:nil=\"true\"></numeroTarjeta><montoTotal>156.08</montoTotal><montoTotalSujetoIva>156.08</montoTotalSujetoIva><codigoMoneda>1</codigoMoneda><tipoCambio>1.00</tipoCambio><montoTotalMoneda>156.08</montoTotalMoneda><montoGiftCard xsi:nil=\"true\"></montoGiftCard><descuentoAdicional xsi:nil=\"true\"></descuentoAdicional><codigoExcepcion>1</codigoExcepcion><cafc>1011917833B0D</cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle></facturaElectronicaCompraVenta>",
+   "xmlFirmado": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?><facturaElectronicaCompraVenta xmlns:xsi=\"http://www.w3.org/2001/XMLSchema-instance\" xsi:noNamespaceSchemaLocation=\"facturaElectronicaCompraVenta.xsd\"><cabecera><nitEmisor>1023456789</nitEmisor><razonSocialEmisor>COMERCIAL ANDINA S.R.L.</razonSocialEmisor><municipio>La Paz</municipio><telefono>2201234</telefono><numeroFactura>125</numeroFactura><cuf>46071AF76898C9AEAC9B633ED4343A78A1A5BF3C24A1B2C3D4E5F6071</cuf><cufd>BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM</cufd><codigoSucursal>0</codigoSucursal><direccion>Av. 16 de Julio N° 1490, El Prado</direccion><codigoPuntoVenta>0</codigoPuntoVenta><fechaEmision>2026-12-14T10:15:30.250</fechaEmision><nombreRazonSocial>Pérez &amp; Asociados</nombreRazonSocial><codigoTipoDocumentoIdentidad>5</codigoTipoDocumentoIdentidad><numeroDocumento>4567890013</numeroDocumento><complemento xsi:nil=\"true\"></complemento><codigoCliente>CLI-0001</codigoCliente><codigoMetodoPago>1</codigoMetodoPago><numeroTarjeta xsi:nil=\"true\"></numeroTarjeta><montoTotal>156.08</montoTotal><montoTotalSujetoIva>156.08</montoTotalSujetoIva><codigoMoneda>1</codigoMoneda><tipoCambio>1.00</tipoCambio><montoTotalMoneda>156.08</montoTotalMoneda><montoGiftCard xsi:nil=\"true\"></montoGiftCard><descuentoAdicional xsi:nil=\"true\"></descuentoAdicional><codigoExcepcion>1</codigoExcepcion><cafc>1011917833B0D</cafc><leyenda>Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.</leyenda><usuario>cajero1</usuario><codigoDocumentoSector>1</codigoDocumentoSector></cabecera><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>CAF-500</codigoProducto><descripcion>Café molido 500 g</descripcion><cantidad>3.00</cantidad><unidadMedida>58</unidadMedida><precioUnitario>45.50</precioUnitario><montoDescuento xsi:nil=\"true\"></montoDescuento><subTotal>136.50</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><detalle><actividadEconomica>477300</actividadEconomica><codigoProductoSin>99100</codigoProductoSin><codigoProducto>AZU-1KG</codigoProducto><descripcion>Azúcar &lt;refinada&gt; 1 kg</descripcion><cantidad>2.50</cantidad><unidadMedida>58</unidadMedida><precioUnitario>8.333</precioUnitario><montoDescuento>1.25</montoDescuento><subTotal>19.58</subTotal><numeroSerie xsi:nil=\"true\"></numeroSerie><numeroImei xsi:nil=\"true\"></numeroImei></detalle><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></CanonicalizationMethod><SignatureMethod Algorithm=\"http://www.w3.org/2001/04/xmldsig-more#rsa-sha256\"></SignatureMethod><Reference URI=\"\"><Transforms><Transform Algorithm=\"http://www.w3.org/2000/09/xmldsig#enveloped-signature\"></Transform><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315#WithComments\"></Transform></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2001/04/xmlenc#sha256\"></DigestMethod><DigestValue>UT2r0Aa0EceB3HQNNZrmHrNBoKjqhsHm+q2Jzq/Jw+M=</DigestValue></Reference></SignedInfo><SignatureValue>M74dP6BHNHi7lr/5PhQ9WKBt+fFwlnEobhnPMLW+w9eyEciF5IIqBE9Z/fpWCY+HtFqYOIOf4se1qiqePoH1junvOI/ilJeyk7fPwkHfE4pNsXgU6Zy9ufBEY1S7wSROhji8Fb1lSiqPwDRQ8ISaAtZUj9//OltAP/wuoULGKNiCzKN8XGf4gswYZPq+GsFyB8N6HtNxktAKd3sjfkLl6sJMopCNLUIk7bcEMgTpvXj/so+T+yI4f4DDA6ejIwvqBQ8aznk9951nB4oP8Ir8HK2EbFYOJVZUB9+DcDTvbMeCWmba3TR2rfkU/UH2DckCvUqA2Vyom1bRFyw+LPpJiw==</SignatureValue><KeyInfo><X509Data><X509Certificate>MIIDkTCCAnmgAwIBAgIUaQUgrGChbJE2zUCq0ZIRCoFFqWYwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzAgFw0yNjEyMTUwMDM1MzZaGA8yMTI2MTEyMTAwMzUzNlowVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsmy1fVvMYLChHbwkq+/y0BJ5Y6ssvd1YtkcFbkFNYcNoRNVreeRErSKqFEwP0+UoF0a3NtMBpyQ34CDpuYFIXwc1LOrCsOkadjzL9r1Uqprn4PRFPeKMr/Q/Jbq44DGR2F/iAsP4yCu+lTWXUxfFRETRWrx0h5B5fY9I/3dpxrCR67CdC5TKUZUxw4dWOahXcB9Ohiavy66pCTOpTDe7xywpQkYtQ5pJtc02kF8zfKWmLYMO7De0kaYG+LGgzXYgVsU/qXatADR/3E821Ve/PUtW4UHHeGM0TYCjC2u4nZeqTz3sYOWyNPmhC4kctfL9/xtnx+C9eftX25wnQR7ZkCAwEAAaNTMFEwHQYDVR0OBBYEFMf6i3nzspF5I1WeSzbUpbD1MouWMB8GA1UdIwQYMBaAFMf6i3nzspF5I1WeSzbUpbD1MouWMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAKadHMMH7bp3hyGcVNuZlW1vPCowykjfrcdHwBE6Urk0w2AxbpPh5kkI1GF/55aAtxnMZElGQhyLFFsAxJ8RGpGP2GPtNkBGvepeH4gGHpSD+/LCyWC7qkONyp+ApQ0W/TwyO2mJqR/OMNSr/Re+0IsV8uNYuhESsxkqP3ecAcQwGeobYIEufe+hL1VXJLPfLN1jwZeZQhN//CRgiFBZbN+ktcZ7hohLfVtsaG7K7p+cg/eifBu5ivKcmbDPN68WnEClcKzaDIO4MwOTPXU1D4021FJ3q2DjffnrhsHCLfmNWY2dQlwnFgwKigrNFTy2StALjCqghkQUoICR8HQ9Hqc=</X509Certificate></X509Data></KeyInfo></Signature></facturaElectronicaCompraVenta>"
+  },
+  {
+   "nombre": "error: NIT con letras y sin ítems",
+   "datos": {
+    "emisor": {
+     "nit": "12AB",
+     "razonSocial": "X",
+     "municipio": "La Paz",
+     "direccion": "Y"
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Pérez & Asociados",
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "codigo": "CLI-0001"
+    },
+    "items": [],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1"
+   },
+   "problemas": [
+    "NIT_INVALIDO:emisor.nit",
+    "SIN_ITEMS:items"
+   ]
+  },
+  {
+   "nombre": "error: tarjeta sin número y complemento con NIT",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "La Paz",
+     "direccion": "Av. 16 de Julio N° 1490, El Prado",
+     "telefono": "2201234",
+     "codigoSucursal": 0,
+     "codigoPuntoVenta": 0
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "complemento": "1A",
+     "codigo": "C"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "CAF-500",
+      "descripcion": "Café molido 500 g",
+      "cantidad": "3",
+      "unidadMedida": 58,
+      "precioUnitario": "45.50"
+     },
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "AZU-1KG",
+      "descripcion": "Azúcar <refinada> 1 kg",
+      "cantidad": "2.5",
+      "unidadMedida": 58,
+      "precioUnitario": "8.333",
+      "montoDescuento": "1.25"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1",
+    "codigoMetodoPago": 2
+   },
+   "problemas": [
+    "COMPLEMENTO_SOLO_CI:cliente.complemento",
+    "REQUERIDO:numeroTarjeta"
+   ]
+  },
+  {
+   "nombre": "error: fecha y descuento mayor que el ítem",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "La Paz",
+     "direccion": "Av. 16 de Julio N° 1490, El Prado",
+     "telefono": "2201234",
+     "codigoSucursal": 0,
+     "codigoPuntoVenta": 0
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-02-30T10:00:00.000",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Pérez & Asociados",
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "codigo": "CLI-0001"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "P",
+      "descripcion": "D",
+      "cantidad": "1",
+      "unidadMedida": 58,
+      "precioUnitario": "10",
+      "montoDescuento": "10.01"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1"
+   },
+   "problemas": [
+    "FECHA_INVALIDA:fechaEmision",
+    "DESCUENTO_EXCEDE:items[0].montoDescuento"
+   ]
+  },
+  {
+   "nombre": "error: boliviano con tipo de cambio distinto de 1 y decimales de más",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "La Paz",
+     "direccion": "Av. 16 de Julio N° 1490, El Prado",
+     "telefono": "2201234",
+     "codigoSucursal": 0,
+     "codigoPuntoVenta": 0
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Pérez & Asociados",
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "codigo": "CLI-0001"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "P",
+      "descripcion": "D",
+      "cantidad": "1.123456",
+      "unidadMedida": 58,
+      "precioUnitario": "10"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1",
+    "tipoCambio": "6.96"
+   },
+   "problemas": [
+    "TIPO_CAMBIO:tipoCambio",
+    "DECIMALES:items[0].cantidad"
+   ]
+  },
+  {
+   "nombre": "error: gift card mayor que el total",
+   "datos": {
+    "emisor": {
+     "nit": "1023456789",
+     "razonSocial": "COMERCIAL ANDINA S.R.L.",
+     "municipio": "La Paz",
+     "direccion": "Av. 16 de Julio N° 1490, El Prado",
+     "telefono": "2201234",
+     "codigoSucursal": 0,
+     "codigoPuntoVenta": 0
+    },
+    "numeroFactura": 125,
+    "fechaEmision": "2026-12-14T10:15:30.250",
+    "cufd": "BQUE+QytqQUDBKVUFOSVRPQkxVRFZNVFVJBMDAwMDAwM",
+    "codigoControl": "A1B2C3D4E5F6071",
+    "cliente": {
+     "nombreRazonSocial": "Pérez & Asociados",
+     "tipoDocumento": 5,
+     "numeroDocumento": "4567890013",
+     "codigo": "CLI-0001"
+    },
+    "items": [
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "CAF-500",
+      "descripcion": "Café molido 500 g",
+      "cantidad": "3",
+      "unidadMedida": 58,
+      "precioUnitario": "45.50"
+     },
+     {
+      "actividadEconomica": "477300",
+      "codigoProductoSin": "99100",
+      "codigoProducto": "AZU-1KG",
+      "descripcion": "Azúcar <refinada> 1 kg",
+      "cantidad": "2.5",
+      "unidadMedida": 58,
+      "precioUnitario": "8.333",
+      "montoDescuento": "1.25"
+     }
+    ],
+    "leyenda": "Ley N° 453: Tienes derecho a recibir información sobre las características y contenidos de los servicios que utilices.",
+    "usuario": "cajero1",
+    "montoGiftCard": "999.99"
+   },
+   "problemas": [
+    "GIFTCARD_EXCEDE:montoGiftCard"
+   ]
+  }
+ ],
+ "chile": [
+  {
+   "nombre": "factura afecta 33",
+   "datos": {
+    "tipo": 33,
+    "folio": 60,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-7",
+     "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE",
+     "giro": "Construcción",
+     "direccion": "Calle Ñuble 77",
+     "comuna": "Ñuñoa",
+     "ciudad": "Santiago"
+    },
+    "items": [
+     {
+      "nombre": "Martillo carpintero 16 oz",
+      "cantidad": "12",
+      "unidad": "UN",
+      "precioUnitario": "5990",
+      "codigo": {
+       "tipo": "INT1",
+       "valor": "MAR-16"
+      }
+     },
+     {
+      "nombre": "Clavos 2\" caja 1 kg",
+      "cantidad": "3.5",
+      "unidad": "KG",
+      "precioUnitario": "2490.5",
+      "descuento": "500"
+     },
+     {
+      "nombre": "Despacho a obra",
+      "monto": "15000",
+      "exento": true
+     }
+    ],
+    "formaPago": 2,
+    "fechaVencimiento": "2027-01-13",
+    "referencias": [
+     {
+      "tipoDocumento": "801",
+      "folio": "OC-4471",
+      "fecha": "2026-12-10",
+      "razon": "Orden de compra"
+     }
+    ]
+   },
+   "caf": "caf-prueba-33.xml",
+   "totales": {
+    "montosItems": [
+     71880,
+     8217,
+     15000
+    ],
+    "montoNeto": 80097,
+    "montoExento": 15000,
+    "tasaIva": "19",
+    "iva": 15218,
+    "montoTotal": 110315
+   },
+   "id": "F60T33",
+   "letras": "CIENTO DIEZ MIL TRESCIENTOS QUINCE PESOS",
+   "ted": "<TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>33</TD><F>60</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>110315</MNT><IT1>Martillo carpintero 16 oz</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>33</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">bO4xihZsXaW1NsTGh2qWveM7P2zOdwngGMgES15P/IMd3r3Uh1SSw4j0zrmPgxvDNGIMoYMgc3QDKCdydCfwLN+2FyaIi6YoqunGqzUHbcfMjdUqnIScCX49WhEE4qZhet09/WqYn+4Rz2JegdIJEqZFUZHgYTdkEISuFb2J3Fc=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">Moe9sjsjceaNZq3mvLtDOOX9Yf1gn2HNiKzrklHYMIoYndYrCjlxJ0kIBhZYywuGw+f7gwl8+YmaaFsE1AXGMpUU+vJmImDOqBhC7CHt3BguPM2C+u9GmZ3M2Ehszea+Cj5Jp/5iXdgqmqireKrd+AUuRBVtxmpY9L1hEHnRjYI=</FRMT></TED>",
+   "xml": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"F60T33\"><Encabezado><IdDoc><TipoDTE>33</TipoDTE><Folio>60</Folio><FchEmis>2026-12-14</FchEmis><FmaPago>2</FmaPago><FchVenc>2027-01-13</FchVenc></IdDoc><Emisor><RUTEmisor>76000001-9</RUTEmisor><RznSoc>EMPRESA DE PRUEBA SPA</RznSoc><GiroEmis>Venta al por menor de artículos de ferretería</GiroEmis><CorreoEmisor>facturas@ejemplo.cl</CorreoEmisor><Acteco>475201</Acteco><DirOrigen>Av. Providencia 1234, of. 56</DirOrigen><CmnaOrigen>Providencia</CmnaOrigen><CiudadOrigen>Santiago</CiudadOrigen></Emisor><Receptor><RUTRecep>76000002-7</RUTRecep><RznSocRecep>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA DEL SUR DE CHILE</RznSocRecep><GiroRecep>Construcción</GiroRecep><DirRecep>Calle Ñuble 77</DirRecep><CmnaRecep>Ñuñoa</CmnaRecep><CiudadRecep>Santiago</CiudadRecep></Receptor><Totales><MntNeto>80097</MntNeto><MntExe>15000</MntExe><TasaIVA>19</TasaIVA><IVA>15218</IVA><MntTotal>110315</MntTotal></Totales></Encabezado><Detalle><NroLinDet>1</NroLinDet><CdgItem><TpoCodigo>INT1</TpoCodigo><VlrCodigo>MAR-16</VlrCodigo></CdgItem><NmbItem>Martillo carpintero 16 oz</NmbItem><QtyItem>12</QtyItem><UnmdItem>UN</UnmdItem><PrcItem>5990</PrcItem><MontoItem>71880</MontoItem></Detalle><Detalle><NroLinDet>2</NroLinDet><NmbItem>Clavos 2\" caja 1 kg</NmbItem><QtyItem>3.5</QtyItem><UnmdItem>KG</UnmdItem><PrcItem>2490.5</PrcItem><DescuentoMonto>500</DescuentoMonto><MontoItem>8217</MontoItem></Detalle><Detalle><NroLinDet>3</NroLinDet><IndExe>1</IndExe><NmbItem>Despacho a obra</NmbItem><MontoItem>15000</MontoItem></Detalle><Referencia><NroLinRef>1</NroLinRef><TpoDocRef>801</TpoDocRef><FolioRef>OC-4471</FolioRef><FchRef>2026-12-10</FchRef><RazonRef>Orden de compra</RazonRef></Referencia><TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>33</TD><F>60</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>110315</MNT><IT1>Martillo carpintero 16 oz</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>33</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">bO4xihZsXaW1NsTGh2qWveM7P2zOdwngGMgES15P/IMd3r3Uh1SSw4j0zrmPgxvDNGIMoYMgc3QDKCdydCfwLN+2FyaIi6YoqunGqzUHbcfMjdUqnIScCX49WhEE4qZhet09/WqYn+4Rz2JegdIJEqZFUZHgYTdkEISuFb2J3Fc=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">Moe9sjsjceaNZq3mvLtDOOX9Yf1gn2HNiKzrklHYMIoYndYrCjlxJ0kIBhZYywuGw+f7gwl8+YmaaFsE1AXGMpUU+vJmImDOqBhC7CHt3BguPM2C+u9GmZ3M2Ehszea+Cj5Jp/5iXdgqmqireKrd+AUuRBVtxmpY9L1hEHnRjYI=</FRMT></TED><TmstFirma>2026-12-14T11:30:00</TmstFirma></Documento></DTE>",
+   "xmlFirmado": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"F60T33\"><Encabezado><IdDoc><TipoDTE>33</TipoDTE><Folio>60</Folio><FchEmis>2026-12-14</FchEmis><FmaPago>2</FmaPago><FchVenc>2027-01-13</FchVenc></IdDoc><Emisor><RUTEmisor>76000001-9</RUTEmisor><RznSoc>EMPRESA DE PRUEBA SPA</RznSoc><GiroEmis>Venta al por menor de artículos de ferretería</GiroEmis><CorreoEmisor>facturas@ejemplo.cl</CorreoEmisor><Acteco>475201</Acteco><DirOrigen>Av. Providencia 1234, of. 56</DirOrigen><CmnaOrigen>Providencia</CmnaOrigen><CiudadOrigen>Santiago</CiudadOrigen></Emisor><Receptor><RUTRecep>76000002-7</RUTRecep><RznSocRecep>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA DEL SUR DE CHILE</RznSocRecep><GiroRecep>Construcción</GiroRecep><DirRecep>Calle Ñuble 77</DirRecep><CmnaRecep>Ñuñoa</CmnaRecep><CiudadRecep>Santiago</CiudadRecep></Receptor><Totales><MntNeto>80097</MntNeto><MntExe>15000</MntExe><TasaIVA>19</TasaIVA><IVA>15218</IVA><MntTotal>110315</MntTotal></Totales></Encabezado><Detalle><NroLinDet>1</NroLinDet><CdgItem><TpoCodigo>INT1</TpoCodigo><VlrCodigo>MAR-16</VlrCodigo></CdgItem><NmbItem>Martillo carpintero 16 oz</NmbItem><QtyItem>12</QtyItem><UnmdItem>UN</UnmdItem><PrcItem>5990</PrcItem><MontoItem>71880</MontoItem></Detalle><Detalle><NroLinDet>2</NroLinDet><NmbItem>Clavos 2\" caja 1 kg</NmbItem><QtyItem>3.5</QtyItem><UnmdItem>KG</UnmdItem><PrcItem>2490.5</PrcItem><DescuentoMonto>500</DescuentoMonto><MontoItem>8217</MontoItem></Detalle><Detalle><NroLinDet>3</NroLinDet><IndExe>1</IndExe><NmbItem>Despacho a obra</NmbItem><MontoItem>15000</MontoItem></Detalle><Referencia><NroLinRef>1</NroLinRef><TpoDocRef>801</TpoDocRef><FolioRef>OC-4471</FolioRef><FchRef>2026-12-10</FchRef><RazonRef>Orden de compra</RazonRef></Referencia><TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>33</TD><F>60</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>110315</MNT><IT1>Martillo carpintero 16 oz</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>33</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">bO4xihZsXaW1NsTGh2qWveM7P2zOdwngGMgES15P/IMd3r3Uh1SSw4j0zrmPgxvDNGIMoYMgc3QDKCdydCfwLN+2FyaIi6YoqunGqzUHbcfMjdUqnIScCX49WhEE4qZhet09/WqYn+4Rz2JegdIJEqZFUZHgYTdkEISuFb2J3Fc=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">Moe9sjsjceaNZq3mvLtDOOX9Yf1gn2HNiKzrklHYMIoYndYrCjlxJ0kIBhZYywuGw+f7gwl8+YmaaFsE1AXGMpUU+vJmImDOqBhC7CHt3BguPM2C+u9GmZ3M2Ehszea+Cj5Jp/5iXdgqmqireKrd+AUuRBVtxmpY9L1hEHnRjYI=</FRMT></TED><TmstFirma>2026-12-14T11:30:00</TmstFirma></Documento><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></CanonicalizationMethod><SignatureMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#rsa-sha1\"></SignatureMethod><Reference URI=\"#F60T33\"><Transforms><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></Transform></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#sha1\"></DigestMethod><DigestValue>lRY7liHaQ8gz81oANXAGyagED1g=</DigestValue></Reference></SignedInfo><SignatureValue>py5f/aYcQZN6IsYoQroyZCEIw2RiKVBpYX5/sQU3p+h4j6uYBTdtUpW88K0HrlhqaMhzNVak942carF/ZntVGplcv+5VL8uvZhCL3McR42AFM2ut//CpJH2ZS66QqnAPzg96ladLDtxC0OrfxTMGnJrPATZuSqluvVWMjDIXZAhEfso3PPmfU2CfiV6ZrHjvDBHwYODnBZLvAx+WaWs2x4mvPrAUEm9kKU4BUh9KcHzFsHYG4/uEuJWcqyT8NVFbF4MH+HKgP94F2nzI4/CjiFMKVRcgvwM8/1p+a0WzCkVLPlrH/uEZ3yPqc51XnGbYFBK6HU5zCveb/4/TiYAZqA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>uybLV9W8xgsKEdvCSr7/LQEnljqyy93Vi2RwVuQU1hw2hE1Wt55EStIqoUTA/T5SgXRrc20wGnJDfgIOm5gUhfBzUs6sKw6Rp2PMv2vVSqmufg9EU94oyv9D8lurjgMZHYX+ICw/jIK76VNZdTF8VERNFavHSHkHl9j0j/d2nGsJHrsJ0LlMpRlTHDh1Y5qFdwH06GJq/LrqkJM6lMN7vHLClCRi1Dmkm1zTaQXzN8paYtgw7sN7SRpgb4saDNdiBWxT+pdq0ANH/cTzbVV789S1bhQcd4YzRNgKMLa7idl6pPPexg5bI0+aELiRy18v3/G2fH4L15+1fbnCdBHtmQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDkTCCAnmgAwIBAgIUaQUgrGChbJE2zUCq0ZIRCoFFqWYwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzAgFw0yNjEyMTUwMDM1MzZaGA8yMTI2MTEyMTAwMzUzNlowVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsmy1fVvMYLChHbwkq+/y0BJ5Y6ssvd1YtkcFbkFNYcNoRNVreeRErSKqFEwP0+UoF0a3NtMBpyQ34CDpuYFIXwc1LOrCsOkadjzL9r1Uqprn4PRFPeKMr/Q/Jbq44DGR2F/iAsP4yCu+lTWXUxfFRETRWrx0h5B5fY9I/3dpxrCR67CdC5TKUZUxw4dWOahXcB9Ohiavy66pCTOpTDe7xywpQkYtQ5pJtc02kF8zfKWmLYMO7De0kaYG+LGgzXYgVsU/qXatADR/3E821Ve/PUtW4UHHeGM0TYCjC2u4nZeqTz3sYOWyNPmhC4kctfL9/xtnx+C9eftX25wnQR7ZkCAwEAAaNTMFEwHQYDVR0OBBYEFMf6i3nzspF5I1WeSzbUpbD1MouWMB8GA1UdIwQYMBaAFMf6i3nzspF5I1WeSzbUpbD1MouWMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAKadHMMH7bp3hyGcVNuZlW1vPCowykjfrcdHwBE6Urk0w2AxbpPh5kkI1GF/55aAtxnMZElGQhyLFFsAxJ8RGpGP2GPtNkBGvepeH4gGHpSD+/LCyWC7qkONyp+ApQ0W/TwyO2mJqR/OMNSr/Re+0IsV8uNYuhESsxkqP3ecAcQwGeobYIEufe+hL1VXJLPfLN1jwZeZQhN//CRgiFBZbN+ktcZ7hohLfVtsaG7K7p+cg/eifBu5ivKcmbDPN68WnEClcKzaDIO4MwOTPXU1D4021FJ3q2DjffnrhsHCLfmNWY2dQlwnFgwKigrNFTy2StALjCqghkQUoICR8HQ9Hqc=</X509Certificate></X509Data></KeyInfo></Signature></DTE>"
+  },
+  {
+   "nombre": "factura exenta 34",
+   "datos": {
+    "tipo": 34,
+    "folio": 7,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-7",
+     "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE",
+     "giro": "Construcción",
+     "direccion": "Calle Ñuble 77",
+     "comuna": "Ñuñoa",
+     "ciudad": "Santiago"
+    },
+    "items": [
+     {
+      "nombre": "Asesoría contable diciembre",
+      "precioUnitario": "350000"
+     }
+    ],
+    "formaPago": 1,
+    "referencias": []
+   },
+   "caf": "caf-prueba-34.xml",
+   "totales": {
+    "montosItems": [
+     350000
+    ],
+    "montoExento": 350000,
+    "montoTotal": 350000
+   },
+   "id": "F7T34",
+   "letras": "TRESCIENTOS CINCUENTA MIL PESOS",
+   "ted": "<TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>34</TD><F>7</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>350000</MNT><IT1>Asesoría contable diciembre</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>34</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">YVmcnki6+RwwJ+b/DVB6o9IvX5aIJx03NvDDWK9JlvJZmXxXviOWEUMXQiVHKUFm5bNgP5XlGoikNifhYvnfFrUmoKK7FCPYKhQk4zPTz7P/2gggEyY5E6fqrkCENZgrNBP2tK5+xlg+caTmRN9Y8CyOMLvflYvi/RRhSfDxF4g=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">T6RHT//CQ0ZYfbtyKB+4yJUUQ8GYUPemAKxBJruf0itG0ia6ucof5WbFPn/cXxtM4ERSvP2mwKdp03asbXdW5Tu5qajsgG4btkCFWpxU8m+ViDG/Gjqx/taLmAcUKuDg+iIG3wsOMW5CVlmuNUZS9omlP3A1iuOutdB2wkk8S4U=</FRMT></TED>",
+   "xml": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"F7T34\"><Encabezado><IdDoc><TipoDTE>34</TipoDTE><Folio>7</Folio><FchEmis>2026-12-14</FchEmis><FmaPago>1</FmaPago></IdDoc><Emisor><RUTEmisor>76000001-9</RUTEmisor><RznSoc>EMPRESA DE PRUEBA SPA</RznSoc><GiroEmis>Venta al por menor de artículos de ferretería</GiroEmis><CorreoEmisor>facturas@ejemplo.cl</CorreoEmisor><Acteco>475201</Acteco><DirOrigen>Av. Providencia 1234, of. 56</DirOrigen><CmnaOrigen>Providencia</CmnaOrigen><CiudadOrigen>Santiago</CiudadOrigen></Emisor><Receptor><RUTRecep>76000002-7</RUTRecep><RznSocRecep>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA DEL SUR DE CHILE</RznSocRecep><GiroRecep>Construcción</GiroRecep><DirRecep>Calle Ñuble 77</DirRecep><CmnaRecep>Ñuñoa</CmnaRecep><CiudadRecep>Santiago</CiudadRecep></Receptor><Totales><MntExe>350000</MntExe><MntTotal>350000</MntTotal></Totales></Encabezado><Detalle><NroLinDet>1</NroLinDet><NmbItem>Asesoría contable diciembre</NmbItem><PrcItem>350000</PrcItem><MontoItem>350000</MontoItem></Detalle><TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>34</TD><F>7</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>350000</MNT><IT1>Asesoría contable diciembre</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>34</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">YVmcnki6+RwwJ+b/DVB6o9IvX5aIJx03NvDDWK9JlvJZmXxXviOWEUMXQiVHKUFm5bNgP5XlGoikNifhYvnfFrUmoKK7FCPYKhQk4zPTz7P/2gggEyY5E6fqrkCENZgrNBP2tK5+xlg+caTmRN9Y8CyOMLvflYvi/RRhSfDxF4g=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">T6RHT//CQ0ZYfbtyKB+4yJUUQ8GYUPemAKxBJruf0itG0ia6ucof5WbFPn/cXxtM4ERSvP2mwKdp03asbXdW5Tu5qajsgG4btkCFWpxU8m+ViDG/Gjqx/taLmAcUKuDg+iIG3wsOMW5CVlmuNUZS9omlP3A1iuOutdB2wkk8S4U=</FRMT></TED><TmstFirma>2026-12-14T11:30:00</TmstFirma></Documento></DTE>",
+   "xmlFirmado": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"F7T34\"><Encabezado><IdDoc><TipoDTE>34</TipoDTE><Folio>7</Folio><FchEmis>2026-12-14</FchEmis><FmaPago>1</FmaPago></IdDoc><Emisor><RUTEmisor>76000001-9</RUTEmisor><RznSoc>EMPRESA DE PRUEBA SPA</RznSoc><GiroEmis>Venta al por menor de artículos de ferretería</GiroEmis><CorreoEmisor>facturas@ejemplo.cl</CorreoEmisor><Acteco>475201</Acteco><DirOrigen>Av. Providencia 1234, of. 56</DirOrigen><CmnaOrigen>Providencia</CmnaOrigen><CiudadOrigen>Santiago</CiudadOrigen></Emisor><Receptor><RUTRecep>76000002-7</RUTRecep><RznSocRecep>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA DEL SUR DE CHILE</RznSocRecep><GiroRecep>Construcción</GiroRecep><DirRecep>Calle Ñuble 77</DirRecep><CmnaRecep>Ñuñoa</CmnaRecep><CiudadRecep>Santiago</CiudadRecep></Receptor><Totales><MntExe>350000</MntExe><MntTotal>350000</MntTotal></Totales></Encabezado><Detalle><NroLinDet>1</NroLinDet><NmbItem>Asesoría contable diciembre</NmbItem><PrcItem>350000</PrcItem><MontoItem>350000</MontoItem></Detalle><TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>34</TD><F>7</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>350000</MNT><IT1>Asesoría contable diciembre</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>34</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">YVmcnki6+RwwJ+b/DVB6o9IvX5aIJx03NvDDWK9JlvJZmXxXviOWEUMXQiVHKUFm5bNgP5XlGoikNifhYvnfFrUmoKK7FCPYKhQk4zPTz7P/2gggEyY5E6fqrkCENZgrNBP2tK5+xlg+caTmRN9Y8CyOMLvflYvi/RRhSfDxF4g=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">T6RHT//CQ0ZYfbtyKB+4yJUUQ8GYUPemAKxBJruf0itG0ia6ucof5WbFPn/cXxtM4ERSvP2mwKdp03asbXdW5Tu5qajsgG4btkCFWpxU8m+ViDG/Gjqx/taLmAcUKuDg+iIG3wsOMW5CVlmuNUZS9omlP3A1iuOutdB2wkk8S4U=</FRMT></TED><TmstFirma>2026-12-14T11:30:00</TmstFirma></Documento><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></CanonicalizationMethod><SignatureMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#rsa-sha1\"></SignatureMethod><Reference URI=\"#F7T34\"><Transforms><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></Transform></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#sha1\"></DigestMethod><DigestValue>bYt5xBSUlcD7nO1FAUCt0qrCVng=</DigestValue></Reference></SignedInfo><SignatureValue>f2rFfZg5kShi9+EdBpPHaqe9byWjiXmHMRfZfuCZQPTejE47rhkRWUer8fyvCxHZQVHlyVT4zQ5STgGw3D6pmpE/64tcOa90Ob5zMHGXvWBtb9lMDYO2Xx9Vu/zOacRrQYuycU0FkQlclmsTnT6mpMIN2HJvb4qvmSigk1iwMJXzrUZIT30hwhQmAN4PGjrF19vhPKzjwsgRk8kJpDWRo7KdER5gg95SoOkfYzK72TgN5ZXtBnSzpBjKH8pFUjOMrC3W5C6DLIbeb+npo+BUeUhnkAIHW2IgD0ebgKpKDArMBY5uUi6DBxBHCvj+0U5Opg5PKKYAgtVUOfcpA+5IEw==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>uybLV9W8xgsKEdvCSr7/LQEnljqyy93Vi2RwVuQU1hw2hE1Wt55EStIqoUTA/T5SgXRrc20wGnJDfgIOm5gUhfBzUs6sKw6Rp2PMv2vVSqmufg9EU94oyv9D8lurjgMZHYX+ICw/jIK76VNZdTF8VERNFavHSHkHl9j0j/d2nGsJHrsJ0LlMpRlTHDh1Y5qFdwH06GJq/LrqkJM6lMN7vHLClCRi1Dmkm1zTaQXzN8paYtgw7sN7SRpgb4saDNdiBWxT+pdq0ANH/cTzbVV789S1bhQcd4YzRNgKMLa7idl6pPPexg5bI0+aELiRy18v3/G2fH4L15+1fbnCdBHtmQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDkTCCAnmgAwIBAgIUaQUgrGChbJE2zUCq0ZIRCoFFqWYwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzAgFw0yNjEyMTUwMDM1MzZaGA8yMTI2MTEyMTAwMzUzNlowVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsmy1fVvMYLChHbwkq+/y0BJ5Y6ssvd1YtkcFbkFNYcNoRNVreeRErSKqFEwP0+UoF0a3NtMBpyQ34CDpuYFIXwc1LOrCsOkadjzL9r1Uqprn4PRFPeKMr/Q/Jbq44DGR2F/iAsP4yCu+lTWXUxfFRETRWrx0h5B5fY9I/3dpxrCR67CdC5TKUZUxw4dWOahXcB9Ohiavy66pCTOpTDe7xywpQkYtQ5pJtc02kF8zfKWmLYMO7De0kaYG+LGgzXYgVsU/qXatADR/3E821Ve/PUtW4UHHeGM0TYCjC2u4nZeqTz3sYOWyNPmhC4kctfL9/xtnx+C9eftX25wnQR7ZkCAwEAAaNTMFEwHQYDVR0OBBYEFMf6i3nzspF5I1WeSzbUpbD1MouWMB8GA1UdIwQYMBaAFMf6i3nzspF5I1WeSzbUpbD1MouWMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAKadHMMH7bp3hyGcVNuZlW1vPCowykjfrcdHwBE6Urk0w2AxbpPh5kkI1GF/55aAtxnMZElGQhyLFFsAxJ8RGpGP2GPtNkBGvepeH4gGHpSD+/LCyWC7qkONyp+ApQ0W/TwyO2mJqR/OMNSr/Re+0IsV8uNYuhESsxkqP3ecAcQwGeobYIEufe+hL1VXJLPfLN1jwZeZQhN//CRgiFBZbN+ktcZ7hohLfVtsaG7K7p+cg/eifBu5ivKcmbDPN68WnEClcKzaDIO4MwOTPXU1D4021FJ3q2DjffnrhsHCLfmNWY2dQlwnFgwKigrNFTy2StALjCqghkQUoICR8HQ9Hqc=</X509Certificate></X509Data></KeyInfo></Signature></DTE>"
+  },
+  {
+   "nombre": "nota de crédito 61 que anula",
+   "datos": {
+    "tipo": 61,
+    "folio": 1,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-7",
+     "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE",
+     "giro": "Construcción",
+     "direccion": "Calle Ñuble 77",
+     "comuna": "Ñuñoa",
+     "ciudad": "Santiago"
+    },
+    "items": [
+     {
+      "nombre": "Martillo carpintero 16 oz",
+      "cantidad": "12",
+      "unidad": "UN",
+      "precioUnitario": "5990",
+      "codigo": {
+       "tipo": "INT1",
+       "valor": "MAR-16"
+      }
+     },
+     {
+      "nombre": "Clavos 2\" caja 1 kg",
+      "cantidad": "3.5",
+      "unidad": "KG",
+      "precioUnitario": "2490.5",
+      "descuento": "500"
+     },
+     {
+      "nombre": "Despacho a obra",
+      "monto": "15000",
+      "exento": true
+     }
+    ],
+    "referencias": [
+     {
+      "tipoDocumento": "33",
+      "folio": "60",
+      "fecha": "2026-12-14",
+      "codigo": 1,
+      "razon": "Anula factura"
+     }
+    ]
+   },
+   "caf": "caf-prueba-61.xml",
+   "totales": {
+    "montosItems": [
+     71880,
+     8217,
+     15000
+    ],
+    "montoNeto": 80097,
+    "montoExento": 15000,
+    "tasaIva": "19",
+    "iva": 15218,
+    "montoTotal": 110315
+   },
+   "id": "F1T61",
+   "letras": "CIENTO DIEZ MIL TRESCIENTOS QUINCE PESOS",
+   "ted": "<TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>61</TD><F>1</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>110315</MNT><IT1>Martillo carpintero 16 oz</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>61</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">YTrgiW6dS3tPfxYXGImSAKnqaq4ixD8Bs78S1TvJlOz/tEapjKya64BJBH8MexbyeulbIjTFNX7NtRYGaB/t4Xvd1AD676wS4UQ+0x01g/L5KlnnSc7SG4GmZrmdIQsTEoBjVcOnN5NzBPlSx1/rFnaYg+1ZW0/2Muez6Mx+nIk=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">bDOfpnng/HlAp7FUccPVLMWHd6qWPvOBTss0q8IkZHfTzAlZXA3mL/Q2GasYr5gltYjIkwMlSk0bb3acs4OlH+nU0OzYMNi/h5GH6OftOsnpAu+P1eBxBNXa/6LXnUFJ06kOAkbgRkav2sgI/ErTIWwvw0N+D8YnaSU2uNI3Fnk=</FRMT></TED>",
+   "xml": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"F1T61\"><Encabezado><IdDoc><TipoDTE>61</TipoDTE><Folio>1</Folio><FchEmis>2026-12-14</FchEmis></IdDoc><Emisor><RUTEmisor>76000001-9</RUTEmisor><RznSoc>EMPRESA DE PRUEBA SPA</RznSoc><GiroEmis>Venta al por menor de artículos de ferretería</GiroEmis><CorreoEmisor>facturas@ejemplo.cl</CorreoEmisor><Acteco>475201</Acteco><DirOrigen>Av. Providencia 1234, of. 56</DirOrigen><CmnaOrigen>Providencia</CmnaOrigen><CiudadOrigen>Santiago</CiudadOrigen></Emisor><Receptor><RUTRecep>76000002-7</RUTRecep><RznSocRecep>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA DEL SUR DE CHILE</RznSocRecep><GiroRecep>Construcción</GiroRecep><DirRecep>Calle Ñuble 77</DirRecep><CmnaRecep>Ñuñoa</CmnaRecep><CiudadRecep>Santiago</CiudadRecep></Receptor><Totales><MntNeto>80097</MntNeto><MntExe>15000</MntExe><TasaIVA>19</TasaIVA><IVA>15218</IVA><MntTotal>110315</MntTotal></Totales></Encabezado><Detalle><NroLinDet>1</NroLinDet><CdgItem><TpoCodigo>INT1</TpoCodigo><VlrCodigo>MAR-16</VlrCodigo></CdgItem><NmbItem>Martillo carpintero 16 oz</NmbItem><QtyItem>12</QtyItem><UnmdItem>UN</UnmdItem><PrcItem>5990</PrcItem><MontoItem>71880</MontoItem></Detalle><Detalle><NroLinDet>2</NroLinDet><NmbItem>Clavos 2\" caja 1 kg</NmbItem><QtyItem>3.5</QtyItem><UnmdItem>KG</UnmdItem><PrcItem>2490.5</PrcItem><DescuentoMonto>500</DescuentoMonto><MontoItem>8217</MontoItem></Detalle><Detalle><NroLinDet>3</NroLinDet><IndExe>1</IndExe><NmbItem>Despacho a obra</NmbItem><MontoItem>15000</MontoItem></Detalle><Referencia><NroLinRef>1</NroLinRef><TpoDocRef>33</TpoDocRef><FolioRef>60</FolioRef><FchRef>2026-12-14</FchRef><CodRef>1</CodRef><RazonRef>Anula factura</RazonRef></Referencia><TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>61</TD><F>1</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>110315</MNT><IT1>Martillo carpintero 16 oz</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>61</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">YTrgiW6dS3tPfxYXGImSAKnqaq4ixD8Bs78S1TvJlOz/tEapjKya64BJBH8MexbyeulbIjTFNX7NtRYGaB/t4Xvd1AD676wS4UQ+0x01g/L5KlnnSc7SG4GmZrmdIQsTEoBjVcOnN5NzBPlSx1/rFnaYg+1ZW0/2Muez6Mx+nIk=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">bDOfpnng/HlAp7FUccPVLMWHd6qWPvOBTss0q8IkZHfTzAlZXA3mL/Q2GasYr5gltYjIkwMlSk0bb3acs4OlH+nU0OzYMNi/h5GH6OftOsnpAu+P1eBxBNXa/6LXnUFJ06kOAkbgRkav2sgI/ErTIWwvw0N+D8YnaSU2uNI3Fnk=</FRMT></TED><TmstFirma>2026-12-14T11:30:00</TmstFirma></Documento></DTE>",
+   "xmlFirmado": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"F1T61\"><Encabezado><IdDoc><TipoDTE>61</TipoDTE><Folio>1</Folio><FchEmis>2026-12-14</FchEmis></IdDoc><Emisor><RUTEmisor>76000001-9</RUTEmisor><RznSoc>EMPRESA DE PRUEBA SPA</RznSoc><GiroEmis>Venta al por menor de artículos de ferretería</GiroEmis><CorreoEmisor>facturas@ejemplo.cl</CorreoEmisor><Acteco>475201</Acteco><DirOrigen>Av. Providencia 1234, of. 56</DirOrigen><CmnaOrigen>Providencia</CmnaOrigen><CiudadOrigen>Santiago</CiudadOrigen></Emisor><Receptor><RUTRecep>76000002-7</RUTRecep><RznSocRecep>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA DEL SUR DE CHILE</RznSocRecep><GiroRecep>Construcción</GiroRecep><DirRecep>Calle Ñuble 77</DirRecep><CmnaRecep>Ñuñoa</CmnaRecep><CiudadRecep>Santiago</CiudadRecep></Receptor><Totales><MntNeto>80097</MntNeto><MntExe>15000</MntExe><TasaIVA>19</TasaIVA><IVA>15218</IVA><MntTotal>110315</MntTotal></Totales></Encabezado><Detalle><NroLinDet>1</NroLinDet><CdgItem><TpoCodigo>INT1</TpoCodigo><VlrCodigo>MAR-16</VlrCodigo></CdgItem><NmbItem>Martillo carpintero 16 oz</NmbItem><QtyItem>12</QtyItem><UnmdItem>UN</UnmdItem><PrcItem>5990</PrcItem><MontoItem>71880</MontoItem></Detalle><Detalle><NroLinDet>2</NroLinDet><NmbItem>Clavos 2\" caja 1 kg</NmbItem><QtyItem>3.5</QtyItem><UnmdItem>KG</UnmdItem><PrcItem>2490.5</PrcItem><DescuentoMonto>500</DescuentoMonto><MontoItem>8217</MontoItem></Detalle><Detalle><NroLinDet>3</NroLinDet><IndExe>1</IndExe><NmbItem>Despacho a obra</NmbItem><MontoItem>15000</MontoItem></Detalle><Referencia><NroLinRef>1</NroLinRef><TpoDocRef>33</TpoDocRef><FolioRef>60</FolioRef><FchRef>2026-12-14</FchRef><CodRef>1</CodRef><RazonRef>Anula factura</RazonRef></Referencia><TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>61</TD><F>1</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>110315</MNT><IT1>Martillo carpintero 16 oz</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>61</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">YTrgiW6dS3tPfxYXGImSAKnqaq4ixD8Bs78S1TvJlOz/tEapjKya64BJBH8MexbyeulbIjTFNX7NtRYGaB/t4Xvd1AD676wS4UQ+0x01g/L5KlnnSc7SG4GmZrmdIQsTEoBjVcOnN5NzBPlSx1/rFnaYg+1ZW0/2Muez6Mx+nIk=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">bDOfpnng/HlAp7FUccPVLMWHd6qWPvOBTss0q8IkZHfTzAlZXA3mL/Q2GasYr5gltYjIkwMlSk0bb3acs4OlH+nU0OzYMNi/h5GH6OftOsnpAu+P1eBxBNXa/6LXnUFJ06kOAkbgRkav2sgI/ErTIWwvw0N+D8YnaSU2uNI3Fnk=</FRMT></TED><TmstFirma>2026-12-14T11:30:00</TmstFirma></Documento><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></CanonicalizationMethod><SignatureMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#rsa-sha1\"></SignatureMethod><Reference URI=\"#F1T61\"><Transforms><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></Transform></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#sha1\"></DigestMethod><DigestValue>dLrcOvaLbNobwJikwu/slhCuV7s=</DigestValue></Reference></SignedInfo><SignatureValue>YWEAG9t7o4EVXNEGtPHDqXnw3MoxWmVlyazryaCHHX/SdmaxO328/s1N3d7s/6qLAbT77CWIv7LA9gIn6vIEMic7hg1m9NIT2zAd/LMSrXGgCXSVmvZAXj6eZIXUVSGujT7PxnsiDOtNkzh8pE1mmj+w7Jq1jE7/HMVHVmVH9Jkcm5QDmBOZIcy4+0PPQuRIOw4gPVk0CCnJLNfrB+mPaxhhkyF3VsYN8iH+q1PIleEsZXZQCsKp0d7zXC0NVXRz8cApeIZZ0+NJtq7IR49/O+bJDvAxvgts014r2flaZIZxwhtla29LLMKLPmyCSmNT9/yGBKIlL99CAuX8GNoUPA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>uybLV9W8xgsKEdvCSr7/LQEnljqyy93Vi2RwVuQU1hw2hE1Wt55EStIqoUTA/T5SgXRrc20wGnJDfgIOm5gUhfBzUs6sKw6Rp2PMv2vVSqmufg9EU94oyv9D8lurjgMZHYX+ICw/jIK76VNZdTF8VERNFavHSHkHl9j0j/d2nGsJHrsJ0LlMpRlTHDh1Y5qFdwH06GJq/LrqkJM6lMN7vHLClCRi1Dmkm1zTaQXzN8paYtgw7sN7SRpgb4saDNdiBWxT+pdq0ANH/cTzbVV789S1bhQcd4YzRNgKMLa7idl6pPPexg5bI0+aELiRy18v3/G2fH4L15+1fbnCdBHtmQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDkTCCAnmgAwIBAgIUaQUgrGChbJE2zUCq0ZIRCoFFqWYwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzAgFw0yNjEyMTUwMDM1MzZaGA8yMTI2MTEyMTAwMzUzNlowVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsmy1fVvMYLChHbwkq+/y0BJ5Y6ssvd1YtkcFbkFNYcNoRNVreeRErSKqFEwP0+UoF0a3NtMBpyQ34CDpuYFIXwc1LOrCsOkadjzL9r1Uqprn4PRFPeKMr/Q/Jbq44DGR2F/iAsP4yCu+lTWXUxfFRETRWrx0h5B5fY9I/3dpxrCR67CdC5TKUZUxw4dWOahXcB9Ohiavy66pCTOpTDe7xywpQkYtQ5pJtc02kF8zfKWmLYMO7De0kaYG+LGgzXYgVsU/qXatADR/3E821Ve/PUtW4UHHeGM0TYCjC2u4nZeqTz3sYOWyNPmhC4kctfL9/xtnx+C9eftX25wnQR7ZkCAwEAAaNTMFEwHQYDVR0OBBYEFMf6i3nzspF5I1WeSzbUpbD1MouWMB8GA1UdIwQYMBaAFMf6i3nzspF5I1WeSzbUpbD1MouWMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAKadHMMH7bp3hyGcVNuZlW1vPCowykjfrcdHwBE6Urk0w2AxbpPh5kkI1GF/55aAtxnMZElGQhyLFFsAxJ8RGpGP2GPtNkBGvepeH4gGHpSD+/LCyWC7qkONyp+ApQ0W/TwyO2mJqR/OMNSr/Re+0IsV8uNYuhESsxkqP3ecAcQwGeobYIEufe+hL1VXJLPfLN1jwZeZQhN//CRgiFBZbN+ktcZ7hohLfVtsaG7K7p+cg/eifBu5ivKcmbDPN68WnEClcKzaDIO4MwOTPXU1D4021FJ3q2DjffnrhsHCLfmNWY2dQlwnFgwKigrNFTy2StALjCqghkQUoICR8HQ9Hqc=</X509Certificate></X509Data></KeyInfo></Signature></DTE>"
+  },
+  {
+   "nombre": "nota de débito 56 por intereses",
+   "datos": {
+    "tipo": 56,
+    "folio": 2,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-7",
+     "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE",
+     "giro": "Construcción",
+     "direccion": "Calle Ñuble 77",
+     "comuna": "Ñuñoa",
+     "ciudad": "Santiago"
+    },
+    "items": [
+     {
+      "nombre": "Intereses por mora",
+      "monto": "8403"
+     }
+    ],
+    "formaPago": 2,
+    "referencias": [
+     {
+      "tipoDocumento": "33",
+      "folio": "60",
+      "fecha": "2026-12-14",
+      "codigo": 3,
+      "razon": "Intereses"
+     }
+    ]
+   },
+   "caf": "caf-prueba-56.xml",
+   "totales": {
+    "montosItems": [
+     8403
+    ],
+    "montoNeto": 8403,
+    "tasaIva": "19",
+    "iva": 1597,
+    "montoTotal": 10000
+   },
+   "id": "F2T56",
+   "letras": "DIEZ MIL PESOS",
+   "ted": "<TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>56</TD><F>2</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>10000</MNT><IT1>Intereses por mora</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>56</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">d9MXe5n3yW2PKTFmw+c/JXRtjlE9QUuPL2CzDs+YO8mKuAt2o+LwWhvjiEMkraIbHP29VTI2lvxj6g6MzgqjNoAz2Jqex/OTj8SNS0tSiLKKpgQKj4V/5MLUvuaDuTE05sM3W3CiqeUSMYDafIqTu8Yc6UXD7U+hFjmtt3fPS6s=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">gP4k6m3WWMKnODYk6a7oNHeWqKXr+kow0oZqLZRUuh4gZxzkOCEvV9FazdUzggJAcsm0IHNj3RUt/b9p5e2l+eZt6GuzsFwdlKnSyhyV6eA8OxW66csGGB1JP3iYJABqNWm/jchwpXHWTRtKeyQmd9MeisROE92VFayP5WbgNW4=</FRMT></TED>",
+   "xml": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"F2T56\"><Encabezado><IdDoc><TipoDTE>56</TipoDTE><Folio>2</Folio><FchEmis>2026-12-14</FchEmis><FmaPago>2</FmaPago></IdDoc><Emisor><RUTEmisor>76000001-9</RUTEmisor><RznSoc>EMPRESA DE PRUEBA SPA</RznSoc><GiroEmis>Venta al por menor de artículos de ferretería</GiroEmis><CorreoEmisor>facturas@ejemplo.cl</CorreoEmisor><Acteco>475201</Acteco><DirOrigen>Av. Providencia 1234, of. 56</DirOrigen><CmnaOrigen>Providencia</CmnaOrigen><CiudadOrigen>Santiago</CiudadOrigen></Emisor><Receptor><RUTRecep>76000002-7</RUTRecep><RznSocRecep>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA DEL SUR DE CHILE</RznSocRecep><GiroRecep>Construcción</GiroRecep><DirRecep>Calle Ñuble 77</DirRecep><CmnaRecep>Ñuñoa</CmnaRecep><CiudadRecep>Santiago</CiudadRecep></Receptor><Totales><MntNeto>8403</MntNeto><TasaIVA>19</TasaIVA><IVA>1597</IVA><MntTotal>10000</MntTotal></Totales></Encabezado><Detalle><NroLinDet>1</NroLinDet><NmbItem>Intereses por mora</NmbItem><MontoItem>8403</MontoItem></Detalle><Referencia><NroLinRef>1</NroLinRef><TpoDocRef>33</TpoDocRef><FolioRef>60</FolioRef><FchRef>2026-12-14</FchRef><CodRef>3</CodRef><RazonRef>Intereses</RazonRef></Referencia><TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>56</TD><F>2</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>10000</MNT><IT1>Intereses por mora</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>56</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">d9MXe5n3yW2PKTFmw+c/JXRtjlE9QUuPL2CzDs+YO8mKuAt2o+LwWhvjiEMkraIbHP29VTI2lvxj6g6MzgqjNoAz2Jqex/OTj8SNS0tSiLKKpgQKj4V/5MLUvuaDuTE05sM3W3CiqeUSMYDafIqTu8Yc6UXD7U+hFjmtt3fPS6s=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">gP4k6m3WWMKnODYk6a7oNHeWqKXr+kow0oZqLZRUuh4gZxzkOCEvV9FazdUzggJAcsm0IHNj3RUt/b9p5e2l+eZt6GuzsFwdlKnSyhyV6eA8OxW66csGGB1JP3iYJABqNWm/jchwpXHWTRtKeyQmd9MeisROE92VFayP5WbgNW4=</FRMT></TED><TmstFirma>2026-12-14T11:30:00</TmstFirma></Documento></DTE>",
+   "xmlFirmado": "<?xml version=\"1.0\" encoding=\"ISO-8859-1\"?><DTE xmlns=\"http://www.sii.cl/SiiDte\" version=\"1.0\"><Documento ID=\"F2T56\"><Encabezado><IdDoc><TipoDTE>56</TipoDTE><Folio>2</Folio><FchEmis>2026-12-14</FchEmis><FmaPago>2</FmaPago></IdDoc><Emisor><RUTEmisor>76000001-9</RUTEmisor><RznSoc>EMPRESA DE PRUEBA SPA</RznSoc><GiroEmis>Venta al por menor de artículos de ferretería</GiroEmis><CorreoEmisor>facturas@ejemplo.cl</CorreoEmisor><Acteco>475201</Acteco><DirOrigen>Av. Providencia 1234, of. 56</DirOrigen><CmnaOrigen>Providencia</CmnaOrigen><CiudadOrigen>Santiago</CiudadOrigen></Emisor><Receptor><RUTRecep>76000002-7</RUTRecep><RznSocRecep>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA DEL SUR DE CHILE</RznSocRecep><GiroRecep>Construcción</GiroRecep><DirRecep>Calle Ñuble 77</DirRecep><CmnaRecep>Ñuñoa</CmnaRecep><CiudadRecep>Santiago</CiudadRecep></Receptor><Totales><MntNeto>8403</MntNeto><TasaIVA>19</TasaIVA><IVA>1597</IVA><MntTotal>10000</MntTotal></Totales></Encabezado><Detalle><NroLinDet>1</NroLinDet><NmbItem>Intereses por mora</NmbItem><MontoItem>8403</MontoItem></Detalle><Referencia><NroLinRef>1</NroLinRef><TpoDocRef>33</TpoDocRef><FolioRef>60</FolioRef><FchRef>2026-12-14</FchRef><CodRef>3</CodRef><RazonRef>Intereses</RazonRef></Referencia><TED version=\"1.0\"><DD><RE>76000001-9</RE><TD>56</TD><F>2</F><FE>2026-12-14</FE><RR>76000002-7</RR><RSR>CONSTRUCTORA O'HIGGINS &amp; CÍA. LIMITADA D</RSR><MNT>10000</MNT><IT1>Intereses por mora</IT1><CAF version=\"1.0\"><DA><RE>76000001-9</RE><RS>EMPRESA DE PRUEBA SPA</RS><TD>56</TD><RNG><D>1</D><H>1000</H></RNG><FA>2026-12-01</FA><RSAPK><M>uI6KIN2R22t63IitR5TWzgx5z4thmh95//W+jDd9tUiviUc00fmp0QiPP5oswcYohYPjcC0x2fXkypxFxQUtraZOdsNvhW7AXosLQUvoETx6qi7n/MY5SZyWuioy19sFIB54C+mTkOALJZ8eAs41Y5yBIYYYSFZdlMQIqSqWNSE=</M><E>AQAB</E></RSAPK><IDK>100</IDK></DA><FRMA algoritmo=\"SHA1withRSA\">d9MXe5n3yW2PKTFmw+c/JXRtjlE9QUuPL2CzDs+YO8mKuAt2o+LwWhvjiEMkraIbHP29VTI2lvxj6g6MzgqjNoAz2Jqex/OTj8SNS0tSiLKKpgQKj4V/5MLUvuaDuTE05sM3W3CiqeUSMYDafIqTu8Yc6UXD7U+hFjmtt3fPS6s=</FRMA></CAF><TSTED>2026-12-14T11:30:00</TSTED></DD><FRMT algoritmo=\"SHA1withRSA\">gP4k6m3WWMKnODYk6a7oNHeWqKXr+kow0oZqLZRUuh4gZxzkOCEvV9FazdUzggJAcsm0IHNj3RUt/b9p5e2l+eZt6GuzsFwdlKnSyhyV6eA8OxW66csGGB1JP3iYJABqNWm/jchwpXHWTRtKeyQmd9MeisROE92VFayP5WbgNW4=</FRMT></TED><TmstFirma>2026-12-14T11:30:00</TmstFirma></Documento><Signature xmlns=\"http://www.w3.org/2000/09/xmldsig#\"><SignedInfo><CanonicalizationMethod Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></CanonicalizationMethod><SignatureMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#rsa-sha1\"></SignatureMethod><Reference URI=\"#F2T56\"><Transforms><Transform Algorithm=\"http://www.w3.org/TR/2001/REC-xml-c14n-20010315\"></Transform></Transforms><DigestMethod Algorithm=\"http://www.w3.org/2000/09/xmldsig#sha1\"></DigestMethod><DigestValue>xuNSOqkjidZK7wZBogbVyBcBcRk=</DigestValue></Reference></SignedInfo><SignatureValue>Xb2tfaR+e9Uffhb8xFRw+8LQ/Nbx5xAd9DYXrVA5xdC6PaaxOtZ9CSB3ktQeA91x/wzM+NpudKNmniItZ9veIueqj7OeZhD8WZlC5nwwt/MQRw79z3ax0c5ZepKZE71a8JqN9qHPe3pM5k6HS4sWrXA/ohMirgmgQ7x2ulu5eESz9BGYDFe7YHQMtj7Vs34ybHMhDf+voUfi9Tz/AWt3fXBFKxasL0osB2xesWn6PdLZCbhjGvQUJN2nJRhaYNxYA5R7CmlvpJg8CJE2SoMDs7uU2wGIOKZdgJWbar3HX9Aozj5CdVtAD1CWvnhz06t/ISfTjbyIXnvNDTMJKsQumA==</SignatureValue><KeyInfo><KeyValue><RSAKeyValue><Modulus>uybLV9W8xgsKEdvCSr7/LQEnljqyy93Vi2RwVuQU1hw2hE1Wt55EStIqoUTA/T5SgXRrc20wGnJDfgIOm5gUhfBzUs6sKw6Rp2PMv2vVSqmufg9EU94oyv9D8lurjgMZHYX+ICw/jIK76VNZdTF8VERNFavHSHkHl9j0j/d2nGsJHrsJ0LlMpRlTHDh1Y5qFdwH06GJq/LrqkJM6lMN7vHLClCRi1Dmkm1zTaQXzN8paYtgw7sN7SRpgb4saDNdiBWxT+pdq0ANH/cTzbVV789S1bhQcd4YzRNgKMLa7idl6pPPexg5bI0+aELiRy18v3/G2fH4L15+1fbnCdBHtmQ==</Modulus><Exponent>AQAB</Exponent></RSAKeyValue></KeyValue><X509Data><X509Certificate>MIIDkTCCAnmgAwIBAgIUaQUgrGChbJE2zUCq0ZIRCoFFqWYwDQYJKoZIhvcNAQELBQAwVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzAgFw0yNjEyMTUwMDM1MzZaGA8yMTI2MTEyMTAwMzUzNlowVzELMAkGA1UEBhMCQk8xHjAcBgNVBAoMFVBSVUVCQVMgZmFjdHVyYS1sYXRhbTEoMCYGA1UEAwwfQ0VSVElGSUNBRE8gREUgUFJVRUJBIE5PIFZBTElETzCCASIwDQYJKoZIhvcNAQEBBQADggEPADCCAQoCggEBALsmy1fVvMYLChHbwkq+/y0BJ5Y6ssvd1YtkcFbkFNYcNoRNVreeRErSKqFEwP0+UoF0a3NtMBpyQ34CDpuYFIXwc1LOrCsOkadjzL9r1Uqprn4PRFPeKMr/Q/Jbq44DGR2F/iAsP4yCu+lTWXUxfFRETRWrx0h5B5fY9I/3dpxrCR67CdC5TKUZUxw4dWOahXcB9Ohiavy66pCTOpTDe7xywpQkYtQ5pJtc02kF8zfKWmLYMO7De0kaYG+LGgzXYgVsU/qXatADR/3E821Ve/PUtW4UHHeGM0TYCjC2u4nZeqTz3sYOWyNPmhC4kctfL9/xtnx+C9eftX25wnQR7ZkCAwEAAaNTMFEwHQYDVR0OBBYEFMf6i3nzspF5I1WeSzbUpbD1MouWMB8GA1UdIwQYMBaAFMf6i3nzspF5I1WeSzbUpbD1MouWMA8GA1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBAKadHMMH7bp3hyGcVNuZlW1vPCowykjfrcdHwBE6Urk0w2AxbpPh5kkI1GF/55aAtxnMZElGQhyLFFsAxJ8RGpGP2GPtNkBGvepeH4gGHpSD+/LCyWC7qkONyp+ApQ0W/TwyO2mJqR/OMNSr/Re+0IsV8uNYuhESsxkqP3ecAcQwGeobYIEufe+hL1VXJLPfLN1jwZeZQhN//CRgiFBZbN+ktcZ7hohLfVtsaG7K7p+cg/eifBu5ivKcmbDPN68WnEClcKzaDIO4MwOTPXU1D4021FJ3q2DjffnrhsHCLfmNWY2dQlwnFgwKigrNFTy2StALjCqghkQUoICR8HQ9Hqc=</X509Certificate></X509Data></KeyInfo></Signature></DTE>"
+  },
+  {
+   "nombre": "error: RUT y emoji",
+   "datos": {
+    "tipo": 33,
+    "folio": 60,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-8",
+     "razonSocial": "Cliente 😀",
+     "giro": "G",
+     "direccion": "D",
+     "comuna": "C"
+    },
+    "items": [
+     {
+      "nombre": "Martillo carpintero 16 oz",
+      "cantidad": "12",
+      "unidad": "UN",
+      "precioUnitario": "5990",
+      "codigo": {
+       "tipo": "INT1",
+       "valor": "MAR-16"
+      }
+     },
+     {
+      "nombre": "Clavos 2\" caja 1 kg",
+      "cantidad": "3.5",
+      "unidad": "KG",
+      "precioUnitario": "2490.5",
+      "descuento": "500"
+     },
+     {
+      "nombre": "Despacho a obra",
+      "monto": "15000",
+      "exento": true
+     }
+    ],
+    "formaPago": 2,
+    "fechaVencimiento": "2027-01-13",
+    "referencias": [
+     {
+      "tipoDocumento": "801",
+      "folio": "OC-4471",
+      "fecha": "2026-12-10",
+      "razon": "Orden de compra"
+     }
+    ]
+   },
+   "caf": "caf-prueba-33.xml",
+   "problemas": [
+    "RUT_INVALIDO:receptor.rut",
+    "CARACTER_NO_LATIN1:receptor.razonSocial"
+   ]
+  },
+  {
+   "nombre": "error: nota sin referencia",
+   "datos": {
+    "tipo": 61,
+    "folio": 60,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-7",
+     "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE",
+     "giro": "Construcción",
+     "direccion": "Calle Ñuble 77",
+     "comuna": "Ñuñoa",
+     "ciudad": "Santiago"
+    },
+    "items": [
+     {
+      "nombre": "Martillo carpintero 16 oz",
+      "cantidad": "12",
+      "unidad": "UN",
+      "precioUnitario": "5990",
+      "codigo": {
+       "tipo": "INT1",
+       "valor": "MAR-16"
+      }
+     },
+     {
+      "nombre": "Clavos 2\" caja 1 kg",
+      "cantidad": "3.5",
+      "unidad": "KG",
+      "precioUnitario": "2490.5",
+      "descuento": "500"
+     },
+     {
+      "nombre": "Despacho a obra",
+      "monto": "15000",
+      "exento": true
+     }
+    ],
+    "formaPago": 2,
+    "fechaVencimiento": "2027-01-13",
+    "referencias": []
+   },
+   "caf": "caf-prueba-61.xml",
+   "problemas": [
+    "NOTA_SIN_REFERENCIA:referencias"
+   ]
+  },
+  {
+   "nombre": "error: 33 solo exenta",
+   "datos": {
+    "tipo": 33,
+    "folio": 60,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-7",
+     "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE",
+     "giro": "Construcción",
+     "direccion": "Calle Ñuble 77",
+     "comuna": "Ñuñoa",
+     "ciudad": "Santiago"
+    },
+    "items": [
+     {
+      "nombre": "Flete",
+      "monto": "1000",
+      "exento": true
+     }
+    ],
+    "formaPago": 2,
+    "fechaVencimiento": "2027-01-13",
+    "referencias": [
+     {
+      "tipoDocumento": "801",
+      "folio": "OC-4471",
+      "fecha": "2026-12-10",
+      "razon": "Orden de compra"
+     }
+    ]
+   },
+   "caf": "caf-prueba-33.xml",
+   "problemas": [
+    "SIN_MONTO_AFECTO:items"
+   ]
+  },
+  {
+   "nombre": "error de CAF: folio fuera de rango",
+   "datos": {
+    "tipo": 33,
+    "folio": 5000,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-7",
+     "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE",
+     "giro": "Construcción",
+     "direccion": "Calle Ñuble 77",
+     "comuna": "Ñuñoa",
+     "ciudad": "Santiago"
+    },
+    "items": [
+     {
+      "nombre": "Martillo carpintero 16 oz",
+      "cantidad": "12",
+      "unidad": "UN",
+      "precioUnitario": "5990",
+      "codigo": {
+       "tipo": "INT1",
+       "valor": "MAR-16"
+      }
+     },
+     {
+      "nombre": "Clavos 2\" caja 1 kg",
+      "cantidad": "3.5",
+      "unidad": "KG",
+      "precioUnitario": "2490.5",
+      "descuento": "500"
+     },
+     {
+      "nombre": "Despacho a obra",
+      "monto": "15000",
+      "exento": true
+     }
+    ],
+    "formaPago": 2,
+    "fechaVencimiento": "2027-01-13",
+    "referencias": [
+     {
+      "tipoDocumento": "801",
+      "folio": "OC-4471",
+      "fecha": "2026-12-10",
+      "razon": "Orden de compra"
+     }
+    ]
+   },
+   "caf": "caf-prueba-33.xml",
+   "problemasCaf": [
+    "CAF_RANGO:folio"
+   ]
+  },
+  {
+   "nombre": "error de CAF: tipo distinto",
+   "datos": {
+    "tipo": 33,
+    "folio": 60,
+    "fechaEmision": "2026-12-14",
+    "emisor": {
+     "rut": "76.000.001-9",
+     "razonSocial": "EMPRESA DE PRUEBA SPA",
+     "giro": "Venta al por menor de artículos de ferretería",
+     "acteco": [
+      475201
+     ],
+     "direccion": "Av. Providencia 1234, of. 56",
+     "comuna": "Providencia",
+     "ciudad": "Santiago",
+     "correo": "facturas@ejemplo.cl"
+    },
+    "receptor": {
+     "rut": "76000002-7",
+     "razonSocial": "CONSTRUCTORA O'HIGGINS & CÍA. LIMITADA DEL SUR DE CHILE",
+     "giro": "Construcción",
+     "direccion": "Calle Ñuble 77",
+     "comuna": "Ñuñoa",
+     "ciudad": "Santiago"
+    },
+    "items": [
+     {
+      "nombre": "Martillo carpintero 16 oz",
+      "cantidad": "12",
+      "unidad": "UN",
+      "precioUnitario": "5990",
+      "codigo": {
+       "tipo": "INT1",
+       "valor": "MAR-16"
+      }
+     },
+     {
+      "nombre": "Clavos 2\" caja 1 kg",
+      "cantidad": "3.5",
+      "unidad": "KG",
+      "precioUnitario": "2490.5",
+      "descuento": "500"
+     },
+     {
+      "nombre": "Despacho a obra",
+      "monto": "15000",
+      "exento": true
+     }
+    ],
+    "formaPago": 2,
+    "fechaVencimiento": "2027-01-13",
+    "referencias": [
+     {
+      "tipoDocumento": "801",
+      "folio": "OC-4471",
+      "fecha": "2026-12-10",
+      "razon": "Orden de compra"
+     }
+    ]
+   },
+   "caf": "caf-prueba-34.xml",
+   "problemasCaf": [
+    "CAF_TIPO:caf"
+   ]
+  }
+ ]
+}
