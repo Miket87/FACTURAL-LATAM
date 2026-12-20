@@ -25,8 +25,8 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/Miket87/FACTURAL-LATAM"
-Issues = "https://github.com/Miket87/FACTURAL-LATAM/issues"
+Homepage = "https://github.com/Miket87/factura-latam"
+Issues = "https://github.com/Miket87/factura-latam/issues"
 
 [project.optional-dependencies]
 firma = ["cryptography>=41"]

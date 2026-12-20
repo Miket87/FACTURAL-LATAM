@@ -55,11 +55,11 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Miket87/FACTURAL-LATAM.git",
+    "url": "git+https://github.com/Miket87/factura-latam.git",
     "directory": "js"
   },
-  "homepage": "https://github.com/Miket87/FACTURAL-LATAM#readme",
+  "homepage": "https://github.com/Miket87/factura-latam#readme",
   "bugs": {
-    "url": "https://github.com/Miket87/FACTURAL-LATAM/issues"
+    "url": "https://github.com/Miket87/factura-latam/issues"
   }
 }

@@ -10,7 +10,7 @@ permissions:
   contents: read
 
 jobs:
-  probar:
+  probar-js:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -19,6 +19,11 @@ jobs:
           node-version: 22
       - run: npm install && npm test
         working-directory: js
+
+  probar-py:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -26,7 +31,7 @@ jobs:
         working-directory: python
 
   npm:
-    needs: probar
+    needs: probar-js
     runs-on: ubuntu-latest
     permissions:
       contents: read
@@ -45,7 +50,7 @@ jobs:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
   pypi:
-    needs: probar
+    needs: probar-py
     runs-on: ubuntu-latest
     environment: pypi
     permissions:
